@@ -32,8 +32,7 @@ schools |> arrange(`FARMS Pct`) |> head(10)
 
 Look at the distribution of FARMS percentages. Do any values look unusual or suspicious? What might it mean if a school has a FARMS percentage of exactly 100? Write two or three sentences describing what you see and whether anything concerns you.
 
-ANSWER HERE
-
+After reviewing the data, the FARMS percentages that stood out to me were the schools at 100%. This means that every student at these schools would be eligible for free or reduced-price meals. Before using these values, though, I'd review how these percentages were calculated to ensure the values were reported accurately.
 
 ### Task 2: Create a Scatterplot and Describe the Results
 
@@ -50,8 +49,7 @@ schools |>
 
 Describe what you see. Is there a clear trend? Does the regression line look like it represents the data well, or does it seem to be pulled in an odd direction? Connect what you observed in Task 1 to what you see here.
 
-ANSWER HERE
-
+Based on the scatterplot above, there doesn't seem to be a clear relationship between the FARMS percentages and math scores. The points are spread out, and the regression line doesn't seem to fit the data well. In fact, the schools with 100% FARMS that stood out in Task 1 may be pulling the regression line in an odd direction. Before drawing a conclusion, I'd check whether those percentages were reported accurately and see how the line changes when those schools are removed.  
 
 ### Task 3: Run the Regression Model
 
@@ -68,8 +66,7 @@ The **p-value** tells you whether the relationship is statistically significant.
 
 Report all three values and describe what they tell you. Does this model support the school board member's claim? Is this even a model worth using?
 
-ANSWER HERE
-
+Based on the regression model, a one-percentage increase in FARMS was associated with about a .12 percentage-point increase among students who met or exceeded math expectations. This is the opposite of what the school board member claimed, and the p-value of .123 is above 0.05--meaning the relationship isn't statistically significant. The adjusted R-squared of 0.0254 also shows that the model accounts for only about 2.5% of the variation in math scores. Based on these results, this model isn't worth using--as I can't rely on it to predict math scores or support the board member's claim.
 
 ### Task 4: What's Driving the Problem? Filter and Rerun.
 
@@ -98,7 +95,7 @@ cat("  Adjusted R-squared:", summary(model_filtered)$adj.r.squared, "\n")
 
 How did removing those schools change the model? Did the coefficient change direction? Did the p-value or R-squared improve meaningfully? What does this tell you about the influence of suspicious data values on a regression model?
 
-ANSWER HERE
+After removing the schools with 100% FARMS percentages, the coefficient stayed positive and increased from .123 to .404. The p-value dropped below 0.05, making the relationship statistically significant--though the filtered model still explains only about 6.5% of the math score's variation. Removing these schools changed the results significantly, meaning suspicious data can impact how steep a regression line is. I'd want to verify how the FARMS percentages were collected and reported before relying on either model.
 
 
 ### Task 5: Even the Better Model Has Problems
@@ -132,8 +129,7 @@ head(schools_filtered |> select(1, `FARMS Pct`, `% Met or Exceeded Math Expectat
 
 What are the largest residuals? Given the model's weak R-squared, how much confidence would you have in labeling these schools as over- or under-performers? Why?
 
-ANSWER HERE
-
+Gulph Elementary had the largest residual, scoring 36.7 percentage points below what the model predicted. Hereford and Whitemarsh also scored well below their predictions--by about 32.5 and 30.8 percentage points. Woodland had the largest positive residual, scoring 28.4 percentage points above its prediction. Given the model's weak R-squared, along with the model explaining only about 6.5% of math score variation, I'd have little confidence in labeling these schools as over- or under-performing. To explain the differences in scores, I'd use these gaps as a starting point for my reporting. 
 
 ### Task 6: Write the Story Pitch
 
@@ -141,4 +137,4 @@ You've now run two models, examined the data quality and seen that even a cleane
 
 Write a short story pitch (3-5 sentences) that addresses the following: Does the data support or contradict the claim? What data quality issues did you find? What would you need - different data, a different model, additional reporting - before you could responsibly publish a story about this claim? Who would you call first?
 
-ANSWER HERE
+My analysis of elementary school math scores in Montgomery County, Pennsylvania, found little evidence to support a school board member's claim that schools with fewer students eligible for subsidized meals do better on state math tests. When I excluded the schools reporting 100% eligibility, schools with higher eligibility rates tended to score better--though the model explained only about 6.5% of score variation. Before publishing a story about this claim, I plan to investigate how the district staff reported these figures and ask why eight schools came in at exactly 100%. I'd also review whether this pattern is consistent across multiple years and look into whether other factors--like student attendance, teacher turnover, or access to tutoring--could explain the datas differences.
