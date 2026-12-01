@@ -30,8 +30,7 @@ schools |> arrange(desc(`FARMS Pct`)) |> head(10)
 
 Are there any data quality issues like the ones you found in the Pennsylvania data? How does the distribution of FARMS percentages compare between the two counties? Note anything that concerns you or gives you confidence in the data.
 
-ANSWER HERE
-
+Based on the data, FARMS percentages in Montgomery County, Maryland, ranged from 4% to 96%, with Broad Acres Elementary reporting the highest percentage of 96%. The Maryland data reports no schools at 100%--a stark difference to the Pennsylvania difference, where eight schools reported 100%. One data issue that stood out to me was that Maryland reported nine schools at exactly 4%. Since 4% is the lowest value the district reported, I'd review whether those schools all actually had the same percentage before relying on the data.
 
 ### Task 2: Create a Scatterplot and Compare (5 points)
 
@@ -39,7 +38,7 @@ Replace the REPLACE_ME value with the correct variable name to create a scatterp
 
 ```{r}
 schools |>
-  ggplot(aes(x = `REPLACE_ME`, y = `% Met or Exceeded Math Expectations`)) +
+  ggplot(aes(x = `FARMS Pct`, y = `% Met or Exceeded Math Expectations`)) +
   geom_point() +
   geom_smooth(method = "lm", se = FALSE, color = "red") +
   labs(x = "FARMS Percentage", y = "% Met or Exceeded Math Expectations",
@@ -48,22 +47,20 @@ schools |>
 
 Describe what you see. Then compare this scatterplot specifically to the Pennsylvania one: what differences do you notice in the direction, strength, and spread of the relationship? The two counties share a name and are both suburban — what might explain why they look so different?
 
-ANSWER HERE
-
+The Maryland scatterplot shows some significant differences in the direction, strength, and spread of the relationship, compared to the Pennsylvania one. In Montgomery County, schools with higher FARMS percentages generally have lower math scores. While the points are still spread out, there's still a clear downward trend represented by the regression line--much clearer than the slight upward trend in the Pennsylvania scatterplot. These differences could be due to the eight Pennsylvania schools reporting 100% FARMS percentages--but before reporting on this data, I'd check whether the two counties reported on data in a similar method and review external factors.
 
 ### Task 3: Linear Regression Model (5 points)
 
 Replace the REPLACE_ME value with the correct variable name to run a linear regression model predicting math scores from FARMS percentage.
 
 ```{r}
-model <- lm(`REPLACE_ME` ~ `FARMS Pct`, data = schools)
+model <- lm(`% Met or Exceeded Math Expectations` ~ `FARMS Pct`, data = schools)
 summary(model)
 ```
 
 Report the three key statistics: the p-value, the Adjusted R-squared, and the coefficient for FARMS Pct. Then interpret them together — not separately. What does the combination of these three numbers tell you about the relationship between poverty and math scores in Montgomery County, Md.? Is this model worth using? How does it compare to the Pennsylvania model?
 
-ANSWER HERE
-
+After running the Maryland data, I discovered the p-value is < 0.00000000000000022, the Adjusted R-squared is 0.6734, and the FARMS pct coefficient is -0.5951. When interpreted together, these trends show a statistically significant downward trend in Montgomery County, Maryland. For every percentage point increase in FARMS eligibility, there's a predicted decrease of about .60 in students meeting or exceeding math expectations. The model also accounts for about 67% of variation in math scores--compared with about 2.5% in the Pennsylvania model. Based on these factors, I'd consider the Maryland model worth using because it accurately fits the data and supports the claimed relationship between FARMS and math scores. 
 
 ### Task 4: Identifying Schools with the Biggest Residuals (6 points)
 
@@ -72,9 +69,9 @@ Replace the REPLACE_ME values with the correct variable names to calculate predi
 ```{r}
 schools <- schools |>
   mutate(
-    predicted = predict(REPLACE_ME),
+    predicted = predict(model),
     residual = `% Met or Exceeded Math Expectations` - predicted,
-    abs_residual = abs(REPLACE_ME)
+    abs_residual = abs(residual)
   ) |>
   arrange(desc(abs_residual))
 
@@ -88,8 +85,11 @@ For each of the two schools, answer:
 - Does anything in that profile help explain why the school is over- or under-performing the model?
 - What would your first reporting question be to the principal of that school?
 
-ANSWER HERE
+The school with the largest positive residual is Fox Chapel Elementary, with a zip code of 20876, and the school with the largest negative residual is Germantown Elementary, with a zip code of 20874.
 
+At Fox Chapel Elementary, about 64.3% of students met or exceed math expectations and the model predicted 34.3%--a difference of 30 percentage points. According to CensusReporter.org, the zip code has 26,406 residents, high percentages of Black and Hispanic residents, and about 52% of adults 25 or older have a bachelor's degree or higher--compared to a statewide average of 43.5%. The median household income was about $119,000--and an estimated 9.8% of residents lived below the poverty line. Higher rates of education may explain why Fox Elementary is over-performing, but since this zip code covers a broader population, I can't say with confidence that this explains the residual. My first question for the principal would be, "With so many students meeting or exceeding math expectations, were there specific changes to math instruction or tutoring this year, and did a certain demographic or grade see the biggest gains?"
+
+Germantown Elementary saw only about 18.6% of students meeting or exceeding math expectations, compared to the model's prediction of 46.7%--28.1 points below the prediction. After reviewing CensusReporter.org, I was surprised to see similarities between the two zip codes. While there were more residents in 20874, two areas had a similar amount of adults with bachelor's degrees or higher, similar median household incomes, and similar racial demographics. Based on these figures, I can't find much to support why Germantown Elementary is under-performing. If I were to pose a question to the principal, I'd ask, "Were lower math scores concentrated in a particular grade, demographic, or math skill, and has your school seen a similar pattern in previous years?"
 
 ### Task 5: Evaluate the Model and Write the Pitch (7 points)
 
@@ -97,4 +97,4 @@ You've now run this analysis on two counties. Return to the school board member'
 
 Write a short story pitch of 4-6 sentences that addresses all of the following: Does the Maryland data support or contradict the claim? How does it compare to what you found in Pennsylvania? What would you ask the school board member if you called them for comment? And what's the most interesting specific finding from your residuals analysis: which school would you want to visit first, and why?
 
-ANSWER HERE
+My analysis of Montgomery County, Maryland, found that elementary schools with fewer students eligible for subsidized meals generally scored higher in math--supporting the board member's claim. In Montgomery County, Pennsylvania, the relationship was much weaker and went in the opposite direction than expected. If I were to call the school board member to comment, I'd ask for the evidence behind their claim and verify how the 100% eligibility in Pennsylvania schools was calculated. Finally, I'd visit Fox Chapel Elementary first--as the difference from the model's prediction peaked my interest. I'd investigate what education policies they implemented and whether the school saw similar results across several years.
