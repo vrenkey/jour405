@@ -1,0 +1,69 @@
+---
+title: "final_project"
+output: html_document
+---
+
+### Set Up
+
+Load necessary packages:
+```{r}
+library("tidyverse")
+knitr::opts_chunk$set(echo = TRUE)
+options(scipen = 999)
+```
+
+Load data:
+```{r}
+#Load the EIA CSV that contains monthly electricity revenue, sales, and customer counts for five Maryland utilities.
+#I downloaded each annual EIA-861M workbook from eia.gov, kept only the Maryland records for residential customers and the five listed utilities, and standardized the column names--combining the data sheets into one CSV.
+eia_compiled_sales_ <- read_csv("EIA 861M Data/eia_861m_md_residential.csv")
+```
+
+In this code-block, I loaded my main dataset--EIA electricity data. It contains 933 monthly records for five Maryland utilities: Potomac Edison, BGE, Pepco, Delmarva Power, and SMECO. The CSV includes electricity revenue, sales, and customer counts for residential Maryland customers, dating from January 2010 through September 2026. 
+
+In my analysis, I'll focus on 'residential_revenue_thousand_dollars' and 'residential_sales_mwh' to calculate cents per kWh. To organize prices before and after June 2025 and match data to monthly inflation prices, I'll use the 'year' and 'month' columns. Finally, I'll identify and filter utility companies with the 'utility_id' and 'utility_label' columns.
+
+Though this dataset provides a great foundation for my analysis, it is missing one thing: SMECO's records start in January 2016 instead of January 2010. However, given that the other utilities have complete datasets, I don't think this will be too much of a problem.
+
+Questions:
+
+If I compare electricity prices across all five utilities using EIA data, can I be sure it's accurate? I read that sometimes customers buy their electricity from one supplier but still use a different utility to deliver it. Is this something I should take into consideration?
+
+```{r}
+#Load monthly U.S. Consumer Price Index data from the U.S. Bureau of Labor Statistics, dating from 1913 to 2026, to adjust electricity price for inflation.
+cpi <- read_csv("https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCNS")
+```
+In this code-block, I loaded a dataset that will help me adjust my calculations for inflation. I linked data from the U.S. Consumer Price Index from FRED. This will help me measure how prices for urban consumers change across the U.S. over time. The file spans from January 1913 through October 2026, but I'll only be using the data from 2010 to 2026. 
+
+The columns I'll be using in my analysis are 'observation_date,' which I'll match to each the values in my EIA dataset, and 'CPIAUCNS,' which adjusts each value to an accurate inflated price.
+
+The only value missing in this dataset is October 2025. I might be able to find this figure online, but I'd like your advice on how to handle this missing value.
+
+Questions:
+
+Is there a way to fill in this missing value, or should I leave out both October 2025 and October 2024 so I'm comparing the same calendar months before and after June 2025?
+
+
+```{r}
+#Load FirstEnergy's monthly residential supply rates to check against EIA price trends.
+pe_sos_rates <-read_csv("First Energy SOS/potomac_edison_sos_rates.csv")
+```
+In this code-block, I loaded 46 monthly residential Standard Offer Service rates from First Energy, Potomac Edison's parent company. This data spans from January 2023 to October 2026, month by month.
+
+In my analysis, I'll focus on the 'date' column to compare the rate to my EIA data, along with the 'sos_rate_dollars_per_kwh' to see how the supply rate changed. This will help me verify my EIA data--as it'll check if the data rose and fell at the same time.
+
+If the datasets differ, I'll need to ensure the table has no missing data. This file leaves out delivery charges and the rates customers pay through third-party suppliers.
+
+Questions:
+
+If the SOS rate and the EIA average rise in different months, what steps should I take to understand why?
+
+
+Research Question:
+Beginning in June 2025, did Potomac Edison's Maryland residential electricity prices rise than those at BGE, Pepco, Delmarva Power, and SMECO?
+
+Null Hypothesis:
+Potomac Edison's average price changed by the same amount as the average change across the four comparison utilities, beginning in June 2025.
+
+Alternative Hypothesis:
+Potomac Edison's average price rose more than the average change across the four comparison utilities, beginning in June 2025.

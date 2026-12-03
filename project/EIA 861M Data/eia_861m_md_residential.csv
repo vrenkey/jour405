@@ -1,0 +1,934 @@
+year,month,utility_id,utility_name,state,residential_revenue_thousand_dollars,residential_sales_mwh,residential_customers,utility_label,data_status,source_file
+2026,1,1167,Baltimore Gas & Electric Co,MD,307270.45,1514340.582,1219303,BGE,Preliminary,sales_2026.xlsx
+2026,1,5027,Delmarva Power,MD,64816.324,280330.684,188139,Delmarva Power,Preliminary,sales_2026.xlsx
+2026,1,15270,Potomac Electric Power Co,MD,135276.287,609172.623,559585,Pepco,Preliminary,sales_2026.xlsx
+2026,1,15263,The Potomac Edison Company,MD,72154.155,436131.734,259033,Potomac Edison,Preliminary,sales_2026.xlsx
+2026,1,17637,Southern Maryland Elec Coop Inc,MD,70189.309,291510.088,164402,SMECO,Preliminary,sales_2026.xlsx
+2026,2,1167,Baltimore Gas & Electric Co,MD,263349.84,1288232.771,1221802,BGE,Preliminary,sales_2026.xlsx
+2026,2,5027,Delmarva Power,MD,59526.161,264449.61,188171,Delmarva Power,Preliminary,sales_2026.xlsx
+2026,2,15270,Potomac Electric Power Co,MD,121911.712,558306.949,559902,Pepco,Preliminary,sales_2026.xlsx
+2026,2,15263,The Potomac Edison Company,MD,65547.556,397570.498,259143,Potomac Edison,Preliminary,sales_2026.xlsx
+2026,2,17637,Southern Maryland Elec Coop Inc,MD,47928.899,245088.098,164466,SMECO,Preliminary,sales_2026.xlsx
+2026,3,1167,Baltimore Gas & Electric Co,MD,244662.1,972454.869,1223359,BGE,Preliminary,sales_2026.xlsx
+2026,3,5027,Delmarva Power,MD,41517.383,181382.344,188291,Delmarva Power,Preliminary,sales_2026.xlsx
+2026,3,15270,Potomac Electric Power Co,MD,99714.23,445329.242,560160,Pepco,Preliminary,sales_2026.xlsx
+2026,3,15263,The Potomac Edison Company,MD,42926.086,259204.634,259359,Potomac Edison,Preliminary,sales_2026.xlsx
+2026,3,17637,Southern Maryland Elec Coop Inc,MD,28896.371,174348.871,165129,SMECO,Preliminary,sales_2026.xlsx
+2026,4,1167,Baltimore Gas & Electric Co,MD,197307.35,790871.774,1225489,BGE,Preliminary,sales_2026.xlsx
+2026,4,5027,Delmarva Power,MD,30599.518,133187.441,188133,Delmarva Power,Preliminary,sales_2026.xlsx
+2026,4,15270,Potomac Electric Power Co,MD,77748.966,346326.98,560281,Pepco,Preliminary,sales_2026.xlsx
+2026,4,15263,The Potomac Edison Company,MD,37918.272,228392.17,259365,Potomac Edison,Preliminary,sales_2026.xlsx
+2026,4,17637,Southern Maryland Elec Coop Inc,MD,25052.031,137991.678,165541,SMECO,Preliminary,sales_2026.xlsx
+2026,5,1167,Baltimore Gas & Electric Co,MD,202543.28,828651.18,1227646,BGE,Preliminary,sales_2026.xlsx
+2026,5,5027,Delmarva Power,MD,29749.229,127952.059,188220,Delmarva Power,Preliminary,sales_2026.xlsx
+2026,5,15270,Potomac Electric Power Co,MD,79738.728,356392.466,560226,Pepco,Preliminary,sales_2026.xlsx
+2026,5,15263,The Potomac Edison Company,MD,36456.767,219554.123,259362,Potomac Edison,Preliminary,sales_2026.xlsx
+2026,5,17637,Southern Maryland Elec Coop Inc,MD,24262.209,143863.305,166173,SMECO,Preliminary,sales_2026.xlsx
+2026,6,1167,Baltimore Gas & Electric Co,MD,240307.21,1101103.109,1228774,BGE,Preliminary,sales_2026.xlsx
+2026,6,5027,Delmarva Power,MD,37224.014,163710.963,188460,Delmarva Power,Preliminary,sales_2026.xlsx
+2026,6,15270,Potomac Electric Power Co,MD,123362.884,453212.351,560558,Pepco,Preliminary,sales_2026.xlsx
+2026,6,15263,The Potomac Edison Company,MD,41202.663,229827.182,259634,Potomac Edison,Preliminary,sales_2026.xlsx
+2026,6,17637,Southern Maryland Elec Coop Inc,MD,33294.334,184309.497,166646,SMECO,Preliminary,sales_2026.xlsx
+2026,7,1167,Baltimore Gas & Electric Co,MD,297002.54,1379654.911,1230131,BGE,Preliminary,sales_2026.xlsx
+2026,7,5027,Delmarva Power,MD,47868.255,212459.613,188642,Delmarva Power,Preliminary,sales_2026.xlsx
+2026,7,15270,Potomac Electric Power Co,MD,153612.767,603593.366,561364,Pepco,Preliminary,sales_2026.xlsx
+2026,7,15263,The Potomac Edison Company,MD,60042.453,341341.738,259865,Potomac Edison,Preliminary,sales_2026.xlsx
+2026,7,17637,Southern Maryland Elec Coop Inc,MD,44038.768,229635.789,166879,SMECO,Preliminary,sales_2026.xlsx
+2026,8,1167,Baltimore Gas & Electric Co,MD,275367.57,1268516.659,1230019,BGE,Preliminary,sales_2026.xlsx
+2026,8,5027,Delmarva Power,MD,48132.613,209275.649,188659,Delmarva Power,Preliminary,sales_2026.xlsx
+2026,8,15270,Potomac Electric Power Co,MD,142920.278,554715.733,561604,Pepco,Preliminary,sales_2026.xlsx
+2026,8,15263,The Potomac Edison Company,MD,51042.784,289189.271,260040,Potomac Edison,Preliminary,sales_2026.xlsx
+2026,8,17637,Southern Maryland Elec Coop Inc,MD,36218.783,218312.569,166668,SMECO,Preliminary,sales_2026.xlsx
+2026,9,1167,Baltimore Gas & Electric Co,MD,215589.5,994121.793,1229261,BGE,Preliminary,sales_2026.xlsx
+2026,9,5027,Delmarva Power,MD,37523.12,162191.365,188743,Delmarva Power,Preliminary,sales_2026.xlsx
+2026,9,15270,Potomac Electric Power Co,MD,121127.223,471887.715,561746,Pepco,Preliminary,sales_2026.xlsx
+2026,9,15263,The Potomac Edison Company,MD,41745.799,235858.227,260285,Potomac Edison,Preliminary,sales_2026.xlsx
+2026,9,17637,Southern Maryland Elec Coop Inc,MD,30092.252,169213.47,166771,SMECO,Preliminary,sales_2026.xlsx
+2025,1,1167,Baltimore Gas & Electric Co,MD,247897.09,1348438.498,1059640,BGE,Final,sales_2025.xlsx
+2025,1,5027,Delmarva Power,MD,59284.706,277359.127,175434,Delmarva Power,Final,sales_2025.xlsx
+2025,1,15270,Potomac Electric Power Co,MD,115450.69,590336.771,500689,Pepco,Final,sales_2025.xlsx
+2025,1,15263,The Potomac Edison Company,MD,62162.183,419961.483,244534,Potomac Edison,Final,sales_2025.xlsx
+2025,1,17637,Southern Maryland Elec Coop Inc,MD,47093.704,297820.386,159722,SMECO,Final,sales_2025.xlsx
+2025,2,1167,Baltimore Gas & Electric Co,MD,197134.34,1043141.138,1084305,BGE,Final,sales_2025.xlsx
+2025,2,5027,Delmarva Power,MD,45498.683,212205.797,177347,Delmarva Power,Final,sales_2025.xlsx
+2025,2,15270,Potomac Electric Power Co,MD,95196.207,486177.545,512095,Pepco,Final,sales_2025.xlsx
+2025,2,15263,The Potomac Edison Company,MD,51609.777,347707.716,247789,Potomac Edison,Final,sales_2025.xlsx
+2025,2,17637,Southern Maryland Elec Coop Inc,MD,33976.834,222285.409,159963,SMECO,Final,sales_2025.xlsx
+2025,3,1167,Baltimore Gas & Electric Co,MD,166367.69,828854.728,1096011,BGE,Final,sales_2025.xlsx
+2025,3,5027,Delmarva Power,MD,38841.051,178224.591,178392,Delmarva Power,Final,sales_2025.xlsx
+2025,3,15270,Potomac Electric Power Co,MD,80648.264,395448.605,515175,Pepco,Final,sales_2025.xlsx
+2025,3,15263,The Potomac Edison Company,MD,39824.996,263054.628,248824,Potomac Edison,Final,sales_2025.xlsx
+2025,3,17637,Southern Maryland Elec Coop Inc,MD,26507.342,174528.244,161619,SMECO,Final,sales_2025.xlsx
+2025,4,1167,Baltimore Gas & Electric Co,MD,137670.41,700312.987,1108038,BGE,Final,sales_2025.xlsx
+2025,4,5027,Delmarva Power,MD,28864.341,129541.212,179150,Delmarva Power,Final,sales_2025.xlsx
+2025,4,15270,Potomac Electric Power Co,MD,67675.093,327858.433,517930,Pepco,Final,sales_2025.xlsx
+2025,4,15263,The Potomac Edison Company,MD,33495.05,221443.944,249678,Potomac Edison,Final,sales_2025.xlsx
+2025,4,17637,Southern Maryland Elec Coop Inc,MD,24244.95,133730.047,162687,SMECO,Final,sales_2025.xlsx
+2025,5,1167,Baltimore Gas & Electric Co,MD,140359.22,709423.632,1127035,BGE,Final,sales_2025.xlsx
+2025,5,5027,Delmarva Power,MD,25870.938,117133.624,180148,Delmarva Power,Final,sales_2025.xlsx
+2025,5,15270,Potomac Electric Power Co,MD,69068.382,341054.207,522296,Pepco,Final,sales_2025.xlsx
+2025,5,15263,The Potomac Edison Company,MD,29455.972,193525.89,250682,Potomac Edison,Final,sales_2025.xlsx
+2025,5,17637,Southern Maryland Elec Coop Inc,MD,23979.831,139565.391,162988,SMECO,Final,sales_2025.xlsx
+2025,6,1167,Baltimore Gas & Electric Co,MD,201407.86,1083284.128,1147718,BGE,Final,sales_2025.xlsx
+2025,6,5027,Delmarva Power,MD,30238.017,141068.168,182222,Delmarva Power,Final,sales_2025.xlsx
+2025,6,15270,Potomac Electric Power Co,MD,101652.288,411470.638,529929,Pepco,Final,sales_2025.xlsx
+2025,6,15263,The Potomac Edison Company,MD,42215.655,268639.057,252722,Potomac Edison,Final,sales_2025.xlsx
+2025,6,17637,Southern Maryland Elec Coop Inc,MD,32500.927,196823.211,163412,SMECO,Final,sales_2025.xlsx
+2025,7,1167,Baltimore Gas & Electric Co,MD,255863.3,1386523.533,1163930,BGE,Final,sales_2025.xlsx
+2025,7,5027,Delmarva Power,MD,47950.052,225680.974,183079,Delmarva Power,Final,sales_2025.xlsx
+2025,7,15270,Potomac Electric Power Co,MD,139586.282,610330.105,535610,Pepco,Final,sales_2025.xlsx
+2025,7,15263,The Potomac Edison Company,MD,52018.194,334183.554,253681,Potomac Edison,Final,sales_2025.xlsx
+2025,7,17637,Southern Maryland Elec Coop Inc,MD,38135.895,240079.757,163665,SMECO,Final,sales_2025.xlsx
+2025,8,1167,Baltimore Gas & Electric Co,MD,206745.13,1033658.637,1171343,BGE,Final,sales_2025.xlsx
+2025,8,5027,Delmarva Power,MD,39271.164,181308.064,183656,Delmarva Power,Final,sales_2025.xlsx
+2025,8,15270,Potomac Electric Power Co,MD,111675.801,474071.094,538404,Pepco,Final,sales_2025.xlsx
+2025,8,15263,The Potomac Edison Company,MD,40210.297,256278.157,254515,Potomac Edison,Final,sales_2025.xlsx
+2025,8,17637,Southern Maryland Elec Coop Inc,MD,30483.72,178767.813,163591,SMECO,Final,sales_2025.xlsx
+2025,9,1167,Baltimore Gas & Electric Co,MD,207868.12,943277.3380000001,1176238,BGE,Final,sales_2025.xlsx
+2025,9,5027,Delmarva Power,MD,33327.818,150067.738,184151,Delmarva Power,Final,sales_2025.xlsx
+2025,9,15270,Potomac Electric Power Co,MD,101186.918,420665.523,540540,Pepco,Final,sales_2025.xlsx
+2025,9,15263,The Potomac Edison Company,MD,32560.6,205661.195,255121,Potomac Edison,Final,sales_2025.xlsx
+2025,9,17637,Southern Maryland Elec Coop Inc,MD,25845.051,148434.219,163903,SMECO,Final,sales_2025.xlsx
+2025,10,1167,Baltimore Gas & Electric Co,MD,178579.37,720157.77,1181381,BGE,Final,sales_2025.xlsx
+2025,10,5027,Delmarva Power,MD,26289.489,116801.784,185188,Delmarva Power,Final,sales_2025.xlsx
+2025,10,15270,Potomac Electric Power Co,MD,78550.128,319563.863,549412,Pepco,Final,sales_2025.xlsx
+2025,10,15263,The Potomac Edison Company,MD,32955.483,204205.043,257056,Potomac Edison,Final,sales_2025.xlsx
+2025,10,17637,Southern Maryland Elec Coop Inc,MD,23655.836,132310.931,164004,SMECO,Final,sales_2025.xlsx
+2025,11,1167,Baltimore Gas & Electric Co,MD,216292.78,892449.939,1192290,BGE,Final,sales_2025.xlsx
+2025,11,5027,Delmarva Power,MD,32243.723,142869.617,185706,Delmarva Power,Final,sales_2025.xlsx
+2025,11,15270,Potomac Electric Power Co,MD,73274.485,362504.665,552910,Pepco,Final,sales_2025.xlsx
+2025,11,15263,The Potomac Edison Company,MD,42590.721,267498.287,257530,Potomac Edison,Final,sales_2025.xlsx
+2025,11,17637,Southern Maryland Elec Coop Inc,MD,28746.95,167323.747,164279,SMECO,Final,sales_2025.xlsx
+2025,12,1167,Baltimore Gas & Electric Co,MD,275633.79,1356420.627,1216592,BGE,Final,sales_2025.xlsx
+2025,12,5027,Delmarva Power,MD,59392.627,269427.631,187598,Delmarva Power,Final,sales_2025.xlsx
+2025,12,15270,Potomac Electric Power Co,MD,123253.309,583156.034,558092,Pepco,Final,sales_2025.xlsx
+2025,12,15263,The Potomac Edison Company,MD,62347.495,395716.212,258867,Potomac Edison,Final,sales_2025.xlsx
+2025,12,17637,Southern Maryland Elec Coop Inc,MD,40723.8,256755.965,164489,SMECO,Final,sales_2025.xlsx
+2024,1,1167,Baltimore Gas & Electric Co,MD,202507.32,1117039.2,1015215,BGE,Final,sales_2024.xlsx
+2024,1,5027,Delmarva Power,MD,42129.989,213200.461,170907,Delmarva Power,Final,sales_2024.xlsx
+2024,1,15270,Potomac Electric Power Co,MD,89103.209,489174.995,480388,Pepco,Final,sales_2024.xlsx
+2024,1,15263,The Potomac Edison Company,MD,48349.736,362007.222,238025,Potomac Edison,Final,sales_2024.xlsx
+2024,1,17637,Southern Maryland Elec Coop Inc,MD,36286.359,242496.938,156976,SMECO,Final,sales_2024.xlsx
+2024,2,1167,Baltimore Gas & Electric Co,MD,163025.28,892321.414,1017448,BGE,Final,sales_2024.xlsx
+2024,2,5027,Delmarva Power,MD,36976.225,185561.552,171002,Delmarva Power,Final,sales_2024.xlsx
+2024,2,15270,Potomac Electric Power Co,MD,76495.178,415537.93,480840,Pepco,Final,sales_2024.xlsx
+2024,2,15263,The Potomac Edison Company,MD,39278.434,291750.061,239016,Potomac Edison,Final,sales_2024.xlsx
+2024,2,17637,Southern Maryland Elec Coop Inc,MD,30499.619,198340.606,157240,SMECO,Final,sales_2024.xlsx
+2024,3,1167,Baltimore Gas & Electric Co,MD,146072.77,775856.507,1019103,BGE,Final,sales_2024.xlsx
+2024,3,5027,Delmarva Power,MD,34862.908,171816.6,171075,Delmarva Power,Final,sales_2024.xlsx
+2024,3,15270,Potomac Electric Power Co,MD,70158.593,367417.221,482748,Pepco,Final,sales_2024.xlsx
+2024,3,15263,The Potomac Edison Company,MD,32975.792,242301.557,239669,Potomac Edison,Final,sales_2024.xlsx
+2024,3,17637,Southern Maryland Elec Coop Inc,MD,25311.467,166409.53,157310,SMECO,Final,sales_2024.xlsx
+2024,4,1167,Baltimore Gas & Electric Co,MD,120661.08,651925.717,1019722,BGE,Final,sales_2024.xlsx
+2024,4,5027,Delmarva Power,MD,25507.924,124844.962,171271,Delmarva Power,Final,sales_2024.xlsx
+2024,4,15270,Potomac Electric Power Co,MD,55677.683,290958.309,483346,Pepco,Final,sales_2024.xlsx
+2024,4,15263,The Potomac Edison Company,MD,29242.771,213916.051,239879,Potomac Edison,Final,sales_2024.xlsx
+2024,4,17637,Southern Maryland Elec Coop Inc,MD,20897.17,134684.286,157769,SMECO,Final,sales_2024.xlsx
+2024,5,1167,Baltimore Gas & Electric Co,MD,129504.52,720369.478,1021714,BGE,Final,sales_2024.xlsx
+2024,5,5027,Delmarva Power,MD,23994.478,117463.64,171539,Delmarva Power,Final,sales_2024.xlsx
+2024,5,15270,Potomac Electric Power Co,MD,62035.339,326457.314,483799,Pepco,Final,sales_2024.xlsx
+2024,5,15263,The Potomac Edison Company,MD,29391.081,215080.556,240078,Potomac Edison,Final,sales_2024.xlsx
+2024,5,17637,Southern Maryland Elec Coop Inc,MD,21587.594,143296.265,157998,SMECO,Final,sales_2024.xlsx
+2024,6,1167,Baltimore Gas & Electric Co,MD,170130.62,1018590.052,1023300,BGE,Final,sales_2024.xlsx
+2024,6,5027,Delmarva Power,MD,26606.413,140008.646,171561,Delmarva Power,Final,sales_2024.xlsx
+2024,6,15270,Potomac Electric Power Co,MD,93016.617,421477.493,484426,Pepco,Final,sales_2024.xlsx
+2024,6,15263,The Potomac Edison Company,MD,37576.072,267612.341,240428,Potomac Edison,Final,sales_2024.xlsx
+2024,6,17637,Southern Maryland Elec Coop Inc,MD,25664.165,196639.482,158293,SMECO,Final,sales_2024.xlsx
+2024,7,1167,Baltimore Gas & Electric Co,MD,204401.54,1237301.121,1026817,BGE,Final,sales_2024.xlsx
+2024,7,5027,Delmarva Power,MD,40786.296,206827.518,171980,Delmarva Power,Final,sales_2024.xlsx
+2024,7,15270,Potomac Electric Power Co,MD,116091.607,577261.891,485692,Pepco,Final,sales_2024.xlsx
+2024,7,15263,The Potomac Edison Company,MD,43246.316,310999.258,240885,Potomac Edison,Final,sales_2024.xlsx
+2024,7,17637,Southern Maryland Elec Coop Inc,MD,33630.016,232448.682,158556,SMECO,Final,sales_2024.xlsx
+2024,8,1167,Baltimore Gas & Electric Co,MD,177850.55,1038073.872,1029698,BGE,Final,sales_2024.xlsx
+2024,8,5027,Delmarva Power,MD,37695.925,188060.116,172359,Delmarva Power,Final,sales_2024.xlsx
+2024,8,15270,Potomac Electric Power Co,MD,109312.62,516769.658,487427,Pepco,Final,sales_2024.xlsx
+2024,8,15263,The Potomac Edison Company,MD,38236.643,273873.278,241205,Potomac Edison,Final,sales_2024.xlsx
+2024,8,17637,Southern Maryland Elec Coop Inc,MD,30016.08,205010.287,158749,SMECO,Final,sales_2024.xlsx
+2024,9,1167,Baltimore Gas & Electric Co,MD,131320.88,751419.102,1031400,BGE,Final,sales_2024.xlsx
+2024,9,5027,Delmarva Power,MD,31865.578,155473.598,172809,Delmarva Power,Final,sales_2024.xlsx
+2024,9,15270,Potomac Electric Power Co,MD,73417.152,329252.126,488643,Pepco,Final,sales_2024.xlsx
+2024,9,15263,The Potomac Edison Company,MD,27548.815,194543.284,241555,Potomac Edison,Final,sales_2024.xlsx
+2024,9,17637,Southern Maryland Elec Coop Inc,MD,23855.717,150286.172,158985,SMECO,Final,sales_2024.xlsx
+2024,10,1167,Baltimore Gas & Electric Co,MD,125967.33,656592.725,1032219,BGE,Final,sales_2024.xlsx
+2024,10,5027,Delmarva Power,MD,22972.139,107208.978,172764,Delmarva Power,Final,sales_2024.xlsx
+2024,10,15270,Potomac Electric Power Co,MD,63691.885,272991.715,488926,Pepco,Final,sales_2024.xlsx
+2024,10,15263,The Potomac Edison Company,MD,26703.303,186313.232,241707,Potomac Edison,Final,sales_2024.xlsx
+2024,10,17637,Southern Maryland Elec Coop Inc,MD,19833.899,130042.918,159345,SMECO,Final,sales_2024.xlsx
+2024,11,1167,Baltimore Gas & Electric Co,MD,144801.89,757201.05,1033565,BGE,Final,sales_2024.xlsx
+2024,11,5027,Delmarva Power,MD,24747.102,116969.512,173161,Delmarva Power,Final,sales_2024.xlsx
+2024,11,15270,Potomac Electric Power Co,MD,59232.212,307021.69,488683,Pepco,Final,sales_2024.xlsx
+2024,11,15263,The Potomac Edison Company,MD,34519.443,244217.069,242022,Potomac Edison,Final,sales_2024.xlsx
+2024,11,17637,Southern Maryland Elec Coop Inc,MD,22586.578,148096.016,159547,SMECO,Final,sales_2024.xlsx
+2024,12,1167,Baltimore Gas & Electric Co,MD,198758.54,1077218.694,1038738,BGE,Final,sales_2024.xlsx
+2024,12,5027,Delmarva Power,MD,45653.537,219856.658,173667,Delmarva Power,Final,sales_2024.xlsx
+2024,12,15270,Potomac Electric Power Co,MD,102498.542,520310.167,490883,Pepco,Final,sales_2024.xlsx
+2024,12,15263,The Potomac Edison Company,MD,46551.572,332860.103,242376,Potomac Edison,Final,sales_2024.xlsx
+2024,12,17637,Southern Maryland Elec Coop Inc,MD,33062.887,230439.493,159733,SMECO,Final,sales_2024.xlsx
+2023,1,1167,Baltimore Gas & Electric Co,MD,153584.875,931894.418,985373,BGE,Final,sales_2023.xlsx
+2023,1,5027,Delmarva Power,MD,31941.669,192191.421,167248,Delmarva Power,Final,sales_2023.xlsx
+2023,1,15270,Potomac Electric Power Co,MD,70899.671,437256.988,467705,Pepco,Final,sales_2023.xlsx
+2023,1,15263,The Potomac Edison Company,MD,29152.676,305847.122,233005,Potomac Edison,Final,sales_2023.xlsx
+2023,1,17637,Southern Maryland Elec Coop Inc,MD,29212.602,203232.157,154060,SMECO,Final,sales_2023.xlsx
+2023,2,1167,Baltimore Gas & Electric Co,MD,133569.15,809016.564,989499,BGE,Final,sales_2023.xlsx
+2023,2,5027,Delmarva Power,MD,29895.134,169442.047,167591,Delmarva Power,Final,sales_2023.xlsx
+2023,2,15270,Potomac Electric Power Co,MD,61234.658,369619.956,469154,Pepco,Final,sales_2023.xlsx
+2023,2,15263,The Potomac Edison Company,MD,28122.797,290238.875,233539,Potomac Edison,Final,sales_2023.xlsx
+2023,2,17637,Southern Maryland Elec Coop Inc,MD,28215.949,173665.076,154163,SMECO,Final,sales_2023.xlsx
+2023,3,1167,Baltimore Gas & Electric Co,MD,130525.7,813336.821,993290,BGE,Final,sales_2023.xlsx
+2023,3,5027,Delmarva Power,MD,30906.592,171794.527,168007,Delmarva Power,Final,sales_2023.xlsx
+2023,3,15270,Potomac Electric Power Co,MD,62580.226,377111.404,470259,Pepco,Final,sales_2023.xlsx
+2023,3,15263,The Potomac Edison Company,MD,26529.791,274202.394,234348,Potomac Edison,Final,sales_2023.xlsx
+2023,3,17637,Southern Maryland Elec Coop Inc,MD,24045.312,173786.845,154897,SMECO,Final,sales_2023.xlsx
+2023,4,1167,Baltimore Gas & Electric Co,MD,102299.61,636350.17,996652,BGE,Final,sales_2023.xlsx
+2023,4,5027,Delmarva Power,MD,21820.043,120432.353,168305,Delmarva Power,Final,sales_2023.xlsx
+2023,4,15270,Potomac Electric Power Co,MD,59643.377,355014.012,471142,Pepco,Final,sales_2023.xlsx
+2023,4,15263,The Potomac Edison Company,MD,18574.195,187734.5,234608,Potomac Edison,Final,sales_2023.xlsx
+2023,4,17637,Southern Maryland Elec Coop Inc,MD,18779.076,127774.285,154920,SMECO,Final,sales_2023.xlsx
+2023,5,1167,Baltimore Gas & Electric Co,MD,104575.71,638661.583,998609,BGE,Final,sales_2023.xlsx
+2023,5,5027,Delmarva Power,MD,19825.556,108377.67,168537,Delmarva Power,Final,sales_2023.xlsx
+2023,5,15270,Potomac Electric Power Co,MD,46448.604,265755.929,471703,Pepco,Final,sales_2023.xlsx
+2023,5,15263,The Potomac Edison Company,MD,19811.895,200791.568,234756,Potomac Edison,Final,sales_2023.xlsx
+2023,5,17637,Southern Maryland Elec Coop Inc,MD,17427.116,127765.202,155462,SMECO,Final,sales_2023.xlsx
+2023,6,1167,Baltimore Gas & Electric Co,MD,124537.2,778975.791,1001176,BGE,Final,sales_2023.xlsx
+2023,6,5027,Delmarva Power,MD,19505.369,114282.713,169154,Delmarva Power,Final,sales_2023.xlsx
+2023,6,15270,Potomac Electric Power Co,MD,71727.573,350039.523,471703,Pepco,Final,sales_2023.xlsx
+2023,6,15263,The Potomac Edison Company,MD,23550.562,194384.828,235358,Potomac Edison,Final,sales_2023.xlsx
+2023,6,17637,Southern Maryland Elec Coop Inc,MD,22718.018,153208.96,156010,SMECO,Final,sales_2023.xlsx
+2023,7,1167,Baltimore Gas & Electric Co,MD,176489.62,1177474.302,1007470,BGE,Final,sales_2023.xlsx
+2023,7,5027,Delmarva Power,MD,29874.64,161727.708,169899,Delmarva Power,Final,sales_2023.xlsx
+2023,7,15270,Potomac Electric Power Co,MD,95789.202,509970.448,471703,Pepco,Final,sales_2023.xlsx
+2023,7,15263,The Potomac Edison Company,MD,35559.045,302952.846,235999,Potomac Edison,Final,sales_2023.xlsx
+2023,7,17637,Southern Maryland Elec Coop Inc,MD,29257.014,218643.226,156049,SMECO,Final,sales_2023.xlsx
+2023,8,1167,Baltimore Gas & Electric Co,MD,155708.18,1022271.053,1009757,BGE,Final,sales_2023.xlsx
+2023,8,5027,Delmarva Power,MD,36242.788,196897.448,170233,Delmarva Power,Final,sales_2023.xlsx
+2023,8,15270,Potomac Electric Power Co,MD,88630.659,469186.001,476107,Pepco,Final,sales_2023.xlsx
+2023,8,15263,The Potomac Edison Company,MD,34294.377,266611.562,236338,Potomac Edison,Final,sales_2023.xlsx
+2023,8,17637,Southern Maryland Elec Coop Inc,MD,27540.974,197472.279,156209,SMECO,Final,sales_2023.xlsx
+2023,9,1167,Baltimore Gas & Electric Co,MD,130574.57,806870.259,1011663,BGE,Final,sales_2023.xlsx
+2023,9,5027,Delmarva Power,MD,36336.675,192591.224,170413,Delmarva Power,Final,sales_2023.xlsx
+2023,9,15270,Potomac Electric Power Co,MD,82334.849,432774.739,477213,Pepco,Final,sales_2023.xlsx
+2023,9,15263,The Potomac Edison Company,MD,29263.757,227298.519,236749,Potomac Edison,Final,sales_2023.xlsx
+2023,9,17637,Southern Maryland Elec Coop Inc,MD,23820.898,157857.335,156234,SMECO,Final,sales_2023.xlsx
+2023,10,1167,Baltimore Gas & Electric Co,MD,116377.76,638445.636,1012140,BGE,Final,sales_2023.xlsx
+2023,10,5027,Delmarva Power,MD,21471.092,110384.722,170718,Delmarva Power,Final,sales_2023.xlsx
+2023,10,15270,Potomac Electric Power Co,MD,60887.741,282360.873,478025,Pepco,Final,sales_2023.xlsx
+2023,10,15263,The Potomac Edison Company,MD,27932.009,194420.961,237122,Potomac Edison,Final,sales_2023.xlsx
+2023,10,17637,Southern Maryland Elec Coop Inc,MD,19914.063,130018.267,156259,SMECO,Final,sales_2023.xlsx
+2023,11,1167,Baltimore Gas & Electric Co,MD,146167.42,813116.636,1013358,BGE,Final,sales_2023.xlsx
+2023,11,5027,Delmarva Power,MD,27482.569,133075.197,170812,Delmarva Power,Final,sales_2023.xlsx
+2023,11,15270,Potomac Electric Power Co,MD,58041.79,329904.354,478943,Pepco,Final,sales_2023.xlsx
+2023,11,15263,The Potomac Edison Company,MD,37196.357,262726.458,237349,Potomac Edison,Final,sales_2023.xlsx
+2023,11,17637,Southern Maryland Elec Coop Inc,MD,23313.534,170369.19,156839,SMECO,Final,sales_2023.xlsx
+2023,12,1167,Baltimore Gas & Electric Co,MD,175469.24,953019.478,1014307,BGE,Final,sales_2023.xlsx
+2023,12,5027,Delmarva Power,MD,36996.467,188775.907,170787,Delmarva Power,Final,sales_2023.xlsx
+2023,12,15270,Potomac Electric Power Co,MD,74307.9,405844.258,479584,Pepco,Final,sales_2023.xlsx
+2023,12,15263,The Potomac Edison Company,MD,41711.192,293059.13,237554,Potomac Edison,Final,sales_2023.xlsx
+2023,12,17637,Southern Maryland Elec Coop Inc,MD,23878.296,205134.684,156946,SMECO,Final,sales_2023.xlsx
+2022,1,1167,Baltimore Gas & Electric Co,MD,151005.477,1168005.331,947798,BGE,Final,sales_2022.xlsx
+2022,1,5027,Delmarva Power,MD,36931.422,240866.674,162780,Delmarva Power,Final,sales_2022.xlsx
+2022,1,15270,Potomac Electric Power Co,MD,72712.285,537833.516,450281,Pepco,Final,sales_2022.xlsx
+2022,1,15263,The Potomac Edison Company,MD,39712.269,384006.469,225369,Potomac Edison,Final,sales_2022.xlsx
+2022,1,17637,Southern Maryland Elec Coop Inc,MD,36200.678,268222.208,151977,SMECO,Final,sales_2022.xlsx
+2022,2,1167,Baltimore Gas & Electric Co,MD,121835.943,878197.832,951439,BGE,Final,sales_2022.xlsx
+2022,2,5027,Delmarva Power,MD,31051.396,201699.986,163266,Delmarva Power,Final,sales_2022.xlsx
+2022,2,15270,Potomac Electric Power Co,MD,61508.01,446478.57,452481,Pepco,Final,sales_2022.xlsx
+2022,2,15263,The Potomac Edison Company,MD,31312.885,298562.179,225937,Potomac Edison,Final,sales_2022.xlsx
+2022,2,17637,Southern Maryland Elec Coop Inc,MD,31310.652,197462.269,152253,SMECO,Final,sales_2022.xlsx
+2022,3,1167,Baltimore Gas & Electric Co,MD,109729.852,777939.067,955017,BGE,Final,sales_2022.xlsx
+2022,3,5027,Delmarva Power,MD,25607.581,162622.034,163741,Delmarva Power,Final,sales_2022.xlsx
+2022,3,15270,Potomac Electric Power Co,MD,51779.228,365925.649,453137,Pepco,Final,sales_2022.xlsx
+2022,3,15263,The Potomac Edison Company,MD,26449.187,251620.925,226566,Potomac Edison,Final,sales_2022.xlsx
+2022,3,17637,Southern Maryland Elec Coop Inc,MD,24157.189,173319.848,152638,SMECO,Final,sales_2022.xlsx
+2022,4,1167,Baltimore Gas & Electric Co,MD,90134.293,651547.694,958469,BGE,Final,sales_2022.xlsx
+2022,4,5027,Delmarva Power,MD,19209.956,121138.537,164162,Delmarva Power,Final,sales_2022.xlsx
+2022,4,15270,Potomac Electric Power Co,MD,41372.123,291305.621,453811,Pepco,Final,sales_2022.xlsx
+2022,4,15263,The Potomac Edison Company,MD,22396.683,209744.229,226975,Potomac Edison,Final,sales_2022.xlsx
+2022,4,17637,Southern Maryland Elec Coop Inc,MD,20064.268,134427.513,153135,SMECO,Final,sales_2022.xlsx
+2022,5,1167,Baltimore Gas & Electric Co,MD,95905.058,700946.4,960123,BGE,Final,sales_2022.xlsx
+2022,5,5027,Delmarva Power,MD,20227.209,124994.19,164454,Delmarva Power,Final,sales_2022.xlsx
+2022,5,15270,Potomac Electric Power Co,MD,41705.671,284415.254,454724,Pepco,Final,sales_2022.xlsx
+2022,5,15263,The Potomac Edison Company,MD,21542.178,203212.709,227589,Potomac Edison,Final,sales_2022.xlsx
+2022,5,17637,Southern Maryland Elec Coop Inc,MD,21715.328,148571.653,153315,SMECO,Final,sales_2022.xlsx
+2022,6,1167,Baltimore Gas & Electric Co,MD,109466.828,859908.814,962704,BGE,Final,sales_2022.xlsx
+2022,6,5027,Delmarva Power,MD,21944.073,138404.785,164672,Delmarva Power,Final,sales_2022.xlsx
+2022,6,15270,Potomac Electric Power Co,MD,69762.048,404005,455879,Pepco,Final,sales_2022.xlsx
+2022,6,15263,The Potomac Edison Company,MD,23680.569,222605.346,228614,Potomac Edison,Final,sales_2022.xlsx
+2022,6,17637,Southern Maryland Elec Coop Inc,MD,26547.03,170998.367,153878,SMECO,Final,sales_2022.xlsx
+2022,7,1167,Baltimore Gas & Electric Co,MD,139070.711,1115652.322,966388,BGE,Final,sales_2022.xlsx
+2022,7,5027,Delmarva Power,MD,30211.847,193168.146,164910,Delmarva Power,Final,sales_2022.xlsx
+2022,7,15270,Potomac Electric Power Co,MD,78984.045,506269.96,459566,Pepco,Final,sales_2022.xlsx
+2022,7,15263,The Potomac Edison Company,MD,30252.801,287995.089,229311,Potomac Edison,Final,sales_2022.xlsx
+2022,7,17637,Southern Maryland Elec Coop Inc,MD,34573.931,216235.509,153639,SMECO,Final,sales_2022.xlsx
+2022,8,1167,Baltimore Gas & Electric Co,MD,132947.379,1085622.01,969377,BGE,Final,sales_2022.xlsx
+2022,8,5027,Delmarva Power,MD,30339.436,194123.989,165459,Delmarva Power,Final,sales_2022.xlsx
+2022,8,15270,Potomac Electric Power Co,MD,75548.214,482408.134,461288,Pepco,Final,sales_2022.xlsx
+2022,8,15263,The Potomac Edison Company,MD,26150.811,267827.382,230305,Potomac Edison,Final,sales_2022.xlsx
+2022,8,17637,Southern Maryland Elec Coop Inc,MD,34169.877,203785.849,153664,SMECO,Final,sales_2022.xlsx
+2022,9,1167,Baltimore Gas & Electric Co,MD,96567.472,750080.318,973453,BGE,Final,sales_2022.xlsx
+2022,9,5027,Delmarva Power,MD,22906.623,147626.849,165928,Delmarva Power,Final,sales_2022.xlsx
+2022,9,15270,Potomac Electric Power Co,MD,61189.835,387403.341,463183,Pepco,Final,sales_2022.xlsx
+2022,9,15263,The Potomac Edison Company,MD,20591.089,206238.971,231034,Potomac Edison,Final,sales_2022.xlsx
+2022,9,17637,Southern Maryland Elec Coop Inc,MD,24434.955,150903.812,153414,SMECO,Final,sales_2022.xlsx
+2022,10,1167,Baltimore Gas & Electric Co,MD,99694.968,651599.192,976657,BGE,Final,sales_2022.xlsx
+2022,10,5027,Delmarva Power,MD,18842.805,113106.898,166292,Delmarva Power,Final,sales_2022.xlsx
+2022,10,15270,Potomac Electric Power Co,MD,52117.928,286085.594,464641,Pepco,Final,sales_2022.xlsx
+2022,10,15263,The Potomac Edison Company,MD,22340.602,207470.983,231487,Potomac Edison,Final,sales_2022.xlsx
+2022,10,17637,Southern Maryland Elec Coop Inc,MD,18312.912,130611.218,153545,SMECO,Final,sales_2022.xlsx
+2022,11,1167,Baltimore Gas & Electric Co,MD,116351.191,764103.363,979314,BGE,Final,sales_2022.xlsx
+2022,11,5027,Delmarva Power,MD,22839.669,127968.854,166436,Delmarva Power,Final,sales_2022.xlsx
+2022,11,15270,Potomac Electric Power Co,MD,49761.033,314042.696,465631,Pepco,Final,sales_2022.xlsx
+2022,11,15263,The Potomac Edison Company,MD,25381.446,237484.538,232045,Potomac Edison,Final,sales_2022.xlsx
+2022,11,17637,Southern Maryland Elec Coop Inc,MD,21678.048,157715.427,153699,SMECO,Final,sales_2022.xlsx
+2022,12,1167,Baltimore Gas & Electric Co,MD,160927.965,1071158.677,981935,BGE,Final,sales_2022.xlsx
+2022,12,5027,Delmarva Power,MD,34502.164,205232.423,166744,Delmarva Power,Final,sales_2022.xlsx
+2022,12,15270,Potomac Electric Power Co,MD,74092.323,462872.871,466572,Pepco,Final,sales_2022.xlsx
+2022,12,15263,The Potomac Edison Company,MD,36767.667,349227.463,232305,Potomac Edison,Final,sales_2022.xlsx
+2022,12,17637,Southern Maryland Elec Coop Inc,MD,40940.491,237028.21,153654,SMECO,Final,sales_2022.xlsx
+2021,1,1167,Baltimore Gas & Electric Co,MD,124996.866,1029535.259,925013,BGE,Final,sales_2021.xlsx
+2021,1,5027,Delmarva Power,MD,31996.658,214191.309,160180,Delmarva Power,Final,sales_2021.xlsx
+2021,1,15270,Potomac Electric Power Co,MD,66277.934,500174.123,441765,Pepco,Final,sales_2021.xlsx
+2021,1,15263,The Potomac Edison Company,MD,33918.476,326171.305,217886,Potomac Edison,Final,sales_2021.xlsx
+2021,1,17637,Southern Maryland Elec Coop Inc,MD,26227.838,240901.482,149649,SMECO,Final,sales_2021.xlsx
+2021,2,1167,Baltimore Gas & Electric Co,MD,110916.044,946257.94,926588,BGE,Final,sales_2021.xlsx
+2021,2,5027,Delmarva Power,MD,30325.994,202649.021,160575,Delmarva Power,Final,sales_2021.xlsx
+2021,2,15270,Potomac Electric Power Co,MD,53790.211,415324.69,442789,Pepco,Final,sales_2021.xlsx
+2021,2,15263,The Potomac Edison Company,MD,34819.074,333956.231,218830,Potomac Edison,Final,sales_2021.xlsx
+2021,2,17637,Southern Maryland Elec Coop Inc,MD,27246.376,227139.156,149883,SMECO,Final,sales_2021.xlsx
+2021,3,1167,Baltimore Gas & Electric Co,MD,92959.772,748626.471,927899,BGE,Final,sales_2021.xlsx
+2021,3,5027,Delmarva Power,MD,25271.771,166305.267,160846,Delmarva Power,Final,sales_2021.xlsx
+2021,3,15270,Potomac Electric Power Co,MD,47613.829,376770.525,443316,Pepco,Final,sales_2021.xlsx
+2021,3,15263,The Potomac Edison Company,MD,26450.893,247299.536,219536,Potomac Edison,Final,sales_2021.xlsx
+2021,3,17637,Southern Maryland Elec Coop Inc,MD,20830.514,170849.985,150526,SMECO,Final,sales_2021.xlsx
+2021,4,1167,Baltimore Gas & Electric Co,MD,75268.799,607638.649,929389,BGE,Final,sales_2021.xlsx
+2021,4,5027,Delmarva Power,MD,18742.878,121766.492,161175,Delmarva Power,Final,sales_2021.xlsx
+2021,4,15270,Potomac Electric Power Co,MD,38650.705,293669.168,443766,Pepco,Final,sales_2021.xlsx
+2021,4,15263,The Potomac Edison Company,MD,21165.512,195414.133,219824,Potomac Edison,Final,sales_2021.xlsx
+2021,4,17637,Southern Maryland Elec Coop Inc,MD,16742.413,134591.43,150290,SMECO,Final,sales_2021.xlsx
+2021,5,1167,Baltimore Gas & Electric Co,MD,79910.168,658934.723,929695,BGE,Final,sales_2021.xlsx
+2021,5,5027,Delmarva Power,MD,17963.129,113364.314,161237,Delmarva Power,Final,sales_2021.xlsx
+2021,5,15270,Potomac Electric Power Co,MD,42494.437,319641.686,443827,Pepco,Final,sales_2021.xlsx
+2021,5,15263,The Potomac Edison Company,MD,20537.963,189254.436,220288,Potomac Edison,Final,sales_2021.xlsx
+2021,5,17637,Southern Maryland Elec Coop Inc,MD,16450.82,137511.527,150387,SMECO,Final,sales_2021.xlsx
+2021,6,1167,Baltimore Gas & Electric Co,MD,102804.116,898385.686,931367,BGE,Final,sales_2021.xlsx
+2021,6,5027,Delmarva Power,MD,21640.431,140745.245,161001,Delmarva Power,Final,sales_2021.xlsx
+2021,6,15270,Potomac Electric Power Co,MD,67969.067,434367.074,444630,Pepco,Final,sales_2021.xlsx
+2021,6,15263,The Potomac Edison Company,MD,25191.763,228427.89,220919,Potomac Edison,Final,sales_2021.xlsx
+2021,6,17637,Southern Maryland Elec Coop Inc,MD,20669.149,182317.987,151359,SMECO,Final,sales_2021.xlsx
+2021,7,1167,Baltimore Gas & Electric Co,MD,128155.149,1073816.209,933788,BGE,Final,sales_2021.xlsx
+2021,7,5027,Delmarva Power,MD,28022.295,187492.522,161127,Delmarva Power,Final,sales_2021.xlsx
+2021,7,15270,Potomac Electric Power Co,MD,69647.458,489224.736,445318,Pepco,Final,sales_2021.xlsx
+2021,7,15263,The Potomac Edison Company,MD,30615.937,280835.521,221487,Potomac Edison,Final,sales_2021.xlsx
+2021,7,17637,Southern Maryland Elec Coop Inc,MD,24922.816,216029.497,151082,SMECO,Final,sales_2021.xlsx
+2021,8,1167,Baltimore Gas & Electric Co,MD,124014.025,1074182.373,936315,BGE,Final,sales_2021.xlsx
+2021,8,5027,Delmarva Power,MD,29130.696,190817.828,161636,Delmarva Power,Final,sales_2021.xlsx
+2021,8,15270,Potomac Electric Power Co,MD,72344.101,495181.003,446412,Pepco,Final,sales_2021.xlsx
+2021,8,15263,The Potomac Edison Company,MD,30191.933,277097.405,222266,Potomac Edison,Final,sales_2021.xlsx
+2021,8,17637,Southern Maryland Elec Coop Inc,MD,24082.478,213369.43,151179,SMECO,Final,sales_2021.xlsx
+2021,9,1167,Baltimore Gas & Electric Co,MD,90019.481,768630.457,938734,BGE,Final,sales_2021.xlsx
+2021,9,5027,Delmarva Power,MD,25591.895,168134.609,161950,Delmarva Power,Final,sales_2021.xlsx
+2021,9,15270,Potomac Electric Power Co,MD,59050.849,404304.037,447431,Pepco,Final,sales_2021.xlsx
+2021,9,15263,The Potomac Edison Company,MD,22724.474,205194.829,222827,Potomac Edison,Final,sales_2021.xlsx
+2021,9,17637,Southern Maryland Elec Coop Inc,MD,20631.064,158090.047,151222,SMECO,Final,sales_2021.xlsx
+2021,10,1167,Baltimore Gas & Electric Co,MD,84857.379,625136.84,941072,BGE,Final,sales_2021.xlsx
+2021,10,5027,Delmarva Power,MD,17445.117,110180.031,162209,Delmarva Power,Final,sales_2021.xlsx
+2021,10,15270,Potomac Electric Power Co,MD,44931.721,281311.475,448079,Pepco,Final,sales_2021.xlsx
+2021,10,15263,The Potomac Edison Company,MD,21184.024,177410.18,223358,Potomac Edison,Final,sales_2021.xlsx
+2021,10,17637,Southern Maryland Elec Coop Inc,MD,18253.524,128552.026,151264,SMECO,Final,sales_2021.xlsx
+2021,11,1167,Baltimore Gas & Electric Co,MD,103059.959,774966.674,942435,BGE,Final,sales_2021.xlsx
+2021,11,5027,Delmarva Power,MD,20968.188,131201.637,162494,Delmarva Power,Final,sales_2021.xlsx
+2021,11,15270,Potomac Electric Power Co,MD,43369.061,322606.306,448866,Pepco,Final,sales_2021.xlsx
+2021,11,15263,The Potomac Edison Company,MD,29749.208,255844.696,224035,Potomac Edison,Final,sales_2021.xlsx
+2021,11,17637,Southern Maryland Elec Coop Inc,MD,22025.515,169695.296,151633,SMECO,Final,sales_2021.xlsx
+2021,12,1167,Baltimore Gas & Electric Co,MD,120529.436,859296.898,944732,BGE,Final,sales_2021.xlsx
+2021,12,5027,Delmarva Power,MD,28834.463,185859.682,162573,Delmarva Power,Final,sales_2021.xlsx
+2021,12,15270,Potomac Electric Power Co,MD,58178.075,424620.067,450056,Pepco,Final,sales_2021.xlsx
+2021,12,15263,The Potomac Edison Company,MD,31819.774,274507.007,224556,Potomac Edison,Final,sales_2021.xlsx
+2021,12,17637,Southern Maryland Elec Coop Inc,MD,24452.769,189769.924,151607,SMECO,Final,sales_2021.xlsx
+2020,1,1167,Baltimore Gas & Electric Co,MD,117185.424,894015.493,904136,BGE,Final,sales_2020.xlsx
+2020,1,5027,Delmarva Power,MD,26244.462,186891.562,158035,Delmarva Power,Final,sales_2020.xlsx
+2020,1,15270,Potomac Electric Power Co,MD,60117.552,426201.941,432519,Pepco,Final,sales_2020.xlsx
+2020,1,15263,The Potomac Edison Company,MD,30901.864,286366.346,214418,Potomac Edison,Final,sales_2020.xlsx
+2020,1,17637,Southern Maryland Elec Coop Inc,MD,26341.662,206178.782,148196,SMECO,Final,sales_2020.xlsx
+2020,2,1167,Baltimore Gas & Electric Co,MD,99836.805,782675.494,905474,BGE,Final,sales_2020.xlsx
+2020,2,5027,Delmarva Power,MD,22965.988,161493.784,157985,Delmarva Power,Final,sales_2020.xlsx
+2020,2,15270,Potomac Electric Power Co,MD,51943.838,361875.897,432741,Pepco,Final,sales_2020.xlsx
+2020,2,15263,The Potomac Edison Company,MD,30605.006,283559.249,214645,Potomac Edison,Final,sales_2020.xlsx
+2020,2,17637,Southern Maryland Elec Coop Inc,MD,23862.29,180240.176,148313,SMECO,Final,sales_2020.xlsx
+2020,3,1167,Baltimore Gas & Electric Co,MD,89839.271,684806.522,906447,BGE,Final,sales_2020.xlsx
+2020,3,5027,Delmarva Power,MD,20346.962,142940.679,158068,Delmarva Power,Final,sales_2020.xlsx
+2020,3,15270,Potomac Electric Power Co,MD,47193.644,326528.682,432343,Pepco,Final,sales_2020.xlsx
+2020,3,15263,The Potomac Edison Company,MD,21480.943,196021.537,214315,Potomac Edison,Final,sales_2020.xlsx
+2020,3,17637,Southern Maryland Elec Coop Inc,MD,19736.801,151331.351,148706,SMECO,Final,sales_2020.xlsx
+2020,4,1167,Baltimore Gas & Electric Co,MD,77635.442,616127.598,910227,BGE,Final,sales_2020.xlsx
+2020,4,5027,Delmarva Power,MD,17517.382,122088.866,158378,Delmarva Power,Final,sales_2020.xlsx
+2020,4,15270,Potomac Electric Power Co,MD,43549.446,299508.882,433470,Pepco,Final,sales_2020.xlsx
+2020,4,15263,The Potomac Edison Company,MD,23073.322,211420.898,214373,Potomac Edison,Final,sales_2020.xlsx
+2020,4,17637,Southern Maryland Elec Coop Inc,MD,16378.683,136455.501,148749,SMECO,Final,sales_2020.xlsx
+2020,5,1167,Baltimore Gas & Electric Co,MD,80874.255,634495.153,913854,BGE,Final,sales_2020.xlsx
+2020,5,5027,Delmarva Power,MD,17728.385,121991.866,158774,Delmarva Power,Final,sales_2020.xlsx
+2020,5,15270,Potomac Electric Power Co,MD,48372.343,331034.508,434379,Pepco,Final,sales_2020.xlsx
+2020,5,15263,The Potomac Edison Company,MD,22620.563,206896.688,214361,Potomac Edison,Final,sales_2020.xlsx
+2020,5,17637,Southern Maryland Elec Coop Inc,MD,15770.437,139231.279,148628,SMECO,Final,sales_2020.xlsx
+2020,6,1167,Baltimore Gas & Electric Co,MD,96492.416,862131.5,917934,BGE,Final,sales_2020.xlsx
+2020,6,5027,Delmarva Power,MD,20603.048,142069.821,159121,Delmarva Power,Final,sales_2020.xlsx
+2020,6,15270,Potomac Electric Power Co,MD,64540.816,386226.381,435800,Pepco,Final,sales_2020.xlsx
+2020,6,15263,The Potomac Edison Company,MD,24282.427,235303.537,214832,Potomac Edison,Final,sales_2020.xlsx
+2020,6,17637,Southern Maryland Elec Coop Inc,MD,18395.193,178065.477,148958,SMECO,Final,sales_2020.xlsx
+2020,7,1167,Baltimore Gas & Electric Co,MD,133513.341,1227067.838,920401,BGE,Final,sales_2020.xlsx
+2020,7,5027,Delmarva Power,MD,28484.909,194770.454,159563,Delmarva Power,Final,sales_2020.xlsx
+2020,7,15270,Potomac Electric Power Co,MD,80993.322,556332.267,437203,Pepco,Final,sales_2020.xlsx
+2020,7,15263,The Potomac Edison Company,MD,30403.958,297140.635,214983,Potomac Edison,Final,sales_2020.xlsx
+2020,7,17637,Southern Maryland Elec Coop Inc,MD,22564.534,238508.388,149369,SMECO,Final,sales_2020.xlsx
+2020,8,1167,Baltimore Gas & Electric Co,MD,119218.002,1072352.85,922680,BGE,Final,sales_2020.xlsx
+2020,8,5027,Delmarva Power,MD,27931.511,188632.597,159774,Delmarva Power,Final,sales_2020.xlsx
+2020,8,15270,Potomac Electric Power Co,MD,73303.277,498200.601,439032,Pepco,Final,sales_2020.xlsx
+2020,8,15263,The Potomac Edison Company,MD,26720.88,259928.583,215477,Potomac Edison,Final,sales_2020.xlsx
+2020,8,17637,Southern Maryland Elec Coop Inc,MD,20976.302,208229.399,149233,SMECO,Final,sales_2020.xlsx
+2020,9,1167,Baltimore Gas & Electric Co,MD,82578.732,723711.379,922253,BGE,Final,sales_2020.xlsx
+2020,9,5027,Delmarva Power,MD,22373.762,146205.795,159636,Delmarva Power,Final,sales_2020.xlsx
+2020,9,15270,Potomac Electric Power Co,MD,54289.605,366820.04,440276,Pepco,Final,sales_2020.xlsx
+2020,9,15263,The Potomac Edison Company,MD,21581.927,207693.57,215592,Potomac Edison,Final,sales_2020.xlsx
+2020,9,17637,Southern Maryland Elec Coop Inc,MD,18020.819,151924.811,149469,SMECO,Final,sales_2020.xlsx
+2020,10,1167,Baltimore Gas & Electric Co,MD,78125.086,605870.716,923875,BGE,Final,sales_2020.xlsx
+2020,10,5027,Delmarva Power,MD,16856.512,110956.391,159938,Delmarva Power,Final,sales_2020.xlsx
+2020,10,15270,Potomac Electric Power Co,MD,42469.065,270602.913,441667,Pepco,Final,sales_2020.xlsx
+2020,10,15263,The Potomac Edison Company,MD,18894.312,166263.083,215936,Potomac Edison,Final,sales_2020.xlsx
+2020,10,17637,Southern Maryland Elec Coop Inc,MD,15337.72,124635.558,149588,SMECO,Final,sales_2020.xlsx
+2020,11,1167,Baltimore Gas & Electric Co,MD,89184.172,688672.668,924441,BGE,Final,sales_2020.xlsx
+2020,11,5027,Delmarva Power,MD,16711.343,107407.721,159839,Delmarva Power,Final,sales_2020.xlsx
+2020,11,15270,Potomac Electric Power Co,MD,41492.918,311007.5,441326,Pepco,Final,sales_2020.xlsx
+2020,11,15263,The Potomac Edison Company,MD,24660.943,221920.891,216618,Potomac Edison,Final,sales_2020.xlsx
+2020,11,17637,Southern Maryland Elec Coop Inc,MD,17691.454,145653.504,149504,SMECO,Final,sales_2020.xlsx
+2020,12,1167,Baltimore Gas & Electric Co,MD,121077.302,995190.379,924270,BGE,Final,sales_2020.xlsx
+2020,12,5027,Delmarva Power,MD,29815.988,198469.403,159765,Delmarva Power,Final,sales_2020.xlsx
+2020,12,15270,Potomac Electric Power Co,MD,58369.286,427995.715,441473,Pepco,Final,sales_2020.xlsx
+2020,12,15263,The Potomac Edison Company,MD,35135.603,320569.266,217241,Potomac Edison,Final,sales_2020.xlsx
+2020,12,17637,Southern Maryland Elec Coop Inc,MD,22685.967,219761.181,149624,SMECO,Final,sales_2020.xlsx
+2019,1,1167,Baltimore Gas & Electric Co,MD,133529.234,1037306.606,888086,BGE,Final,sales_2019.xlsx
+2019,1,5027,Delmarva Power,MD,29946.658,209845.326,154953,Delmarva Power,Final,sales_2019.xlsx
+2019,1,15270,Potomac Electric Power Co,MD,63203.219,468489.411,414870,Pepco,Final,sales_2019.xlsx
+2019,1,15263,The Potomac Edison Company,MD,37834.7,364187.373,211812,Potomac Edison,Final,sales_2019.xlsx
+2019,1,17637,Southern Maryland Elec Coop Inc,MD,31506.692,246081.816,146550,SMECO,Final,sales_2019.xlsx
+2019,2,1167,Baltimore Gas & Electric Co,MD,110996.989,844272.084,889400,BGE,Final,sales_2019.xlsx
+2019,2,5027,Delmarva Power,MD,25325.331,178749.894,155275,Delmarva Power,Final,sales_2019.xlsx
+2019,2,15270,Potomac Electric Power Co,MD,54816.939,401978.204,426354,Pepco,Final,sales_2019.xlsx
+2019,2,15263,The Potomac Edison Company,MD,30045.349,288320.116,211320,Potomac Edison,Final,sales_2019.xlsx
+2019,2,17637,Southern Maryland Elec Coop Inc,MD,27675.003,193528.839,146772,SMECO,Final,sales_2019.xlsx
+2019,3,1167,Baltimore Gas & Electric Co,MD,105819.704,786895.755,891178,BGE,Final,sales_2019.xlsx
+2019,3,5027,Delmarva Power,MD,24565.183,171259.172,155695,Delmarva Power,Final,sales_2019.xlsx
+2019,3,15270,Potomac Electric Power Co,MD,55204.592,395210.319,426354,Pepco,Final,sales_2019.xlsx
+2019,3,15263,The Potomac Edison Company,MD,29382.308,280714.753,211762,Potomac Edison,Final,sales_2019.xlsx
+2019,3,17637,Southern Maryland Elec Coop Inc,MD,23630.777,182965.679,147223,SMECO,Final,sales_2019.xlsx
+2019,4,1167,Baltimore Gas & Electric Co,MD,75168.207,512883.948,892306,BGE,Final,sales_2019.xlsx
+2019,4,5027,Delmarva Power,MD,16092.136,111858.697,156091,Delmarva Power,Final,sales_2019.xlsx
+2019,4,15270,Potomac Electric Power Co,MD,41010.636,285142.473,426576,Pepco,Final,sales_2019.xlsx
+2019,4,15263,The Potomac Edison Company,MD,16658.737,169041.159,212102,Potomac Edison,Final,sales_2019.xlsx
+2019,4,17637,Southern Maryland Elec Coop Inc,MD,18628.465,119299.275,147421,SMECO,Final,sales_2019.xlsx
+2019,5,1167,Baltimore Gas & Electric Co,MD,83962.343,626962.348,892730,BGE,Final,sales_2019.xlsx
+2019,5,5027,Delmarva Power,MD,16623.072,109328.895,156066,Delmarva Power,Final,sales_2019.xlsx
+2019,5,15270,Potomac Electric Power Co,MD,41479.729,295097.991,426463,Pepco,Final,sales_2019.xlsx
+2019,5,15263,The Potomac Edison Company,MD,20345.481,187640.645,212101,Potomac Edison,Final,sales_2019.xlsx
+2019,5,17637,Southern Maryland Elec Coop Inc,MD,18066.618,146888.598,147880,SMECO,Final,sales_2019.xlsx
+2019,6,1167,Baltimore Gas & Electric Co,MD,91830.229,800237.478,893271,BGE,Final,sales_2019.xlsx
+2019,6,5027,Delmarva Power,MD,19457.158,133203.006,156255,Delmarva Power,Final,sales_2019.xlsx
+2019,6,15270,Potomac Electric Power Co,MD,61660.009,371707.658,427045,Pepco,Final,sales_2019.xlsx
+2019,6,15263,The Potomac Edison Company,MD,21449.138,211238.368,212341,Potomac Edison,Final,sales_2019.xlsx
+2019,6,17637,Southern Maryland Elec Coop Inc,MD,20793.287,162296.399,147925,SMECO,Final,sales_2019.xlsx
+2019,7,1167,Baltimore Gas & Electric Co,MD,118920.296,1098664.254,895023,BGE,Final,sales_2019.xlsx
+2019,7,5027,Delmarva Power,MD,26928.793,192498.939,156611,Delmarva Power,Final,sales_2019.xlsx
+2019,7,15270,Potomac Electric Power Co,MD,77046.9,501448.423,428713,Pepco,Final,sales_2019.xlsx
+2019,7,15263,The Potomac Edison Company,MD,27655.379,274960.162,212793,Potomac Edison,Final,sales_2019.xlsx
+2019,7,17637,Southern Maryland Elec Coop Inc,MD,24176.16,226000.557,147982,SMECO,Final,sales_2019.xlsx
+2019,8,1167,Baltimore Gas & Electric Co,MD,103016.071,949693.754,896826,BGE,Final,sales_2019.xlsx
+2019,8,5027,Delmarva Power,MD,26457.882,186216.932,156906,Delmarva Power,Final,sales_2019.xlsx
+2019,8,15270,Potomac Electric Power Co,MD,69030.353,454346.582,430158,Pepco,Final,sales_2019.xlsx
+2019,8,15263,The Potomac Edison Company,MD,24437.611,242217.768,213028,Potomac Edison,Final,sales_2019.xlsx
+2019,8,17637,Southern Maryland Elec Coop Inc,MD,21920.184,219444.332,147890,SMECO,Final,sales_2019.xlsx
+2019,9,1167,Baltimore Gas & Electric Co,MD,82419.258,747892.465,898708,BGE,Final,sales_2019.xlsx
+2019,9,5027,Delmarva Power,MD,19353.903,131602.985,157292,Delmarva Power,Final,sales_2019.xlsx
+2019,9,15270,Potomac Electric Power Co,MD,58112.443,376075.976,431101,Pepco,Final,sales_2019.xlsx
+2019,9,15263,The Potomac Edison Company,MD,21747.42,214030.94,213506,Potomac Edison,Final,sales_2019.xlsx
+2019,9,17637,Southern Maryland Elec Coop Inc,MD,19304.658,154929.552,147562,SMECO,Final,sales_2019.xlsx
+2019,10,1167,Baltimore Gas & Electric Co,MD,72086.842,559279.374,899232,BGE,Final,sales_2019.xlsx
+2019,10,5027,Delmarva Power,MD,15705.888,102360.016,157494,Delmarva Power,Final,sales_2019.xlsx
+2019,10,15270,Potomac Electric Power Co,MD,46956.772,284079.626,431227,Pepco,Final,sales_2019.xlsx
+2019,10,15263,The Potomac Edison Company,MD,16934.458,165442.644,213268,Potomac Edison,Final,sales_2019.xlsx
+2019,10,17637,Southern Maryland Elec Coop Inc,MD,16635.587,117699.932,148225,SMECO,Final,sales_2019.xlsx
+2019,11,1167,Baltimore Gas & Electric Co,MD,87510.147,736260.301,900480,BGE,Final,sales_2019.xlsx
+2019,11,5027,Delmarva Power,MD,19167.616,132056.7,157805,Delmarva Power,Final,sales_2019.xlsx
+2019,11,15270,Potomac Electric Power Co,MD,44551.071,321176.818,431902,Pepco,Final,sales_2019.xlsx
+2019,11,15263,The Potomac Edison Company,MD,25647.809,252840.387,213616,Potomac Edison,Final,sales_2019.xlsx
+2019,11,17637,Southern Maryland Elec Coop Inc,MD,19280.872,148836.471,147787,SMECO,Final,sales_2019.xlsx
+2019,12,1167,Baltimore Gas & Electric Co,MD,112334.845,911685.7670000001,901789,BGE,Final,sales_2019.xlsx
+2019,12,5027,Delmarva Power,MD,24855.738,178574.186,157850,Delmarva Power,Final,sales_2019.xlsx
+2019,12,15270,Potomac Electric Power Co,MD,58752.05,414139.065,431896,Pepco,Final,sales_2019.xlsx
+2019,12,15263,The Potomac Edison Company,MD,31076.427,298657.232,213837,Potomac Edison,Final,sales_2019.xlsx
+2019,12,17637,Southern Maryland Elec Coop Inc,MD,22951.169,208037.174,148190,SMECO,Final,sales_2019.xlsx
+2018,1,1167,Baltimore Gas & Electric Co,MD,140041.39,1095500.795,878568,BGE,Final,sales_2018.xlsx
+2018,1,5027,Delmarva Power,MD,33547.354,238746.493,152655,Delmarva Power,Final,sales_2018.xlsx
+2018,1,15270,Potomac Electric Power Co,MD,67383.817,514935.816,414870,Pepco,Final,sales_2018.xlsx
+2018,1,15263,The Potomac Edison Company,MD,39960.073,369941.617,210017,Potomac Edison,Final,sales_2018.xlsx
+2018,1,17637,Southern Maryland Elec Coop Inc,MD,35899.314,275349.877,144039,SMECO,Final,sales_2018.xlsx
+2018,2,1167,Baltimore Gas & Electric Co,MD,102169.698,748863.828,879186,BGE,Final,sales_2018.xlsx
+2018,2,5027,Delmarva Power,MD,22770.236,156437.469,152955,Delmarva Power,Final,sales_2018.xlsx
+2018,2,15270,Potomac Electric Power Co,MD,49994.837,362855.236,414870,Pepco,Final,sales_2018.xlsx
+2018,2,15263,The Potomac Edison Company,MD,28717.527,263681.391,210100,Potomac Edison,Final,sales_2018.xlsx
+2018,2,17637,Southern Maryland Elec Coop Inc,MD,23469,209472.852,144540,SMECO,Final,sales_2018.xlsx
+2018,3,1167,Baltimore Gas & Electric Co,MD,103004.11,804163.6,879646,BGE,Final,sales_2018.xlsx
+2018,3,5027,Delmarva Power,MD,23991.417,180446.851,153257,Delmarva Power,Final,sales_2018.xlsx
+2018,3,15270,Potomac Electric Power Co,MD,53429.302,413590.667,414870,Pepco,Final,sales_2018.xlsx
+2018,3,15263,The Potomac Edison Company,MD,32272.517,297210.195,210162,Potomac Edison,Final,sales_2018.xlsx
+2018,3,17637,Southern Maryland Elec Coop Inc,MD,22332.824,170893.146,144053,SMECO,Final,sales_2018.xlsx
+2018,4,1167,Baltimore Gas & Electric Co,MD,81177.562,597145.38,880324,BGE,Final,sales_2018.xlsx
+2018,4,5027,Delmarva Power,MD,19656.473,132395.679,153381,Delmarva Power,Final,sales_2018.xlsx
+2018,4,15270,Potomac Electric Power Co,MD,44035.562,318998.271,414870,Pepco,Final,sales_2018.xlsx
+2018,4,15263,The Potomac Edison Company,MD,22078.905,200689.405,210477,Potomac Edison,Final,sales_2018.xlsx
+2018,4,17637,Southern Maryland Elec Coop Inc,MD,17305.811,167164.165,144719,SMECO,Final,sales_2018.xlsx
+2018,5,1167,Baltimore Gas & Electric Co,MD,85317.19,655856.431,881359,BGE,Final,sales_2018.xlsx
+2018,5,5027,Delmarva Power,MD,16900.095,110972.498,153516,Delmarva Power,Final,sales_2018.xlsx
+2018,5,15270,Potomac Electric Power Co,MD,41767.248,296625.727,414870,Pepco,Final,sales_2018.xlsx
+2018,5,15263,The Potomac Edison Company,MD,21785.43,197328.026,209935,Potomac Edison,Final,sales_2018.xlsx
+2018,5,17637,Southern Maryland Elec Coop Inc,MD,16340.836,138565.844,144792,SMECO,Final,sales_2018.xlsx
+2018,6,1167,Baltimore Gas & Electric Co,MD,96102.411,777742.487,882873,BGE,Final,sales_2018.xlsx
+2018,6,5027,Delmarva Power,MD,19713.724,128665.353,153505,Delmarva Power,Final,sales_2018.xlsx
+2018,6,15270,Potomac Electric Power Co,MD,62880.237,364813.078,414870,Pepco,Final,sales_2018.xlsx
+2018,6,15263,The Potomac Edison Company,MD,22387.314,210226.872,209896,Potomac Edison,Final,sales_2018.xlsx
+2018,6,17637,Southern Maryland Elec Coop Inc,MD,20782.266,159385.014,145593,SMECO,Final,sales_2018.xlsx
+2018,7,1167,Baltimore Gas & Electric Co,MD,120518.401,981851.148,883487,BGE,Final,sales_2018.xlsx
+2018,7,5027,Delmarva Power,MD,26096.687,177449.701,153794,Delmarva Power,Final,sales_2018.xlsx
+2018,7,15270,Potomac Electric Power Co,MD,74354.843,471518.437,414870,Pepco,Final,sales_2018.xlsx
+2018,7,15263,The Potomac Edison Company,MD,28003.889,265026.451,210452,Potomac Edison,Final,sales_2018.xlsx
+2018,7,17637,Southern Maryland Elec Coop Inc,MD,25432.696,192056.783,145907,SMECO,Final,sales_2018.xlsx
+2018,8,1167,Baltimore Gas & Electric Co,MD,112550.999,989945.48,885771,BGE,Final,sales_2018.xlsx
+2018,8,5027,Delmarva Power,MD,27301.127,181347.79,154043,Delmarva Power,Final,sales_2018.xlsx
+2018,8,15270,Potomac Electric Power Co,MD,73001.911,456932.531,414870,Pepco,Final,sales_2018.xlsx
+2018,8,15263,The Potomac Edison Company,MD,25216.117,238088.52,210712,Potomac Edison,Final,sales_2018.xlsx
+2018,8,17637,Southern Maryland Elec Coop Inc,MD,24536.627,198206.415,146105,SMECO,Final,sales_2018.xlsx
+2018,9,1167,Baltimore Gas & Electric Co,MD,89495.847,769550.992,886114,BGE,Final,sales_2018.xlsx
+2018,9,5027,Delmarva Power,MD,21959.837,142793.202,154125,Delmarva Power,Final,sales_2018.xlsx
+2018,9,15270,Potomac Electric Power Co,MD,64632.037,406181.157,414870,Pepco,Final,sales_2018.xlsx
+2018,9,15263,The Potomac Edison Company,MD,23545.567,221564.042,210961,Potomac Edison,Final,sales_2018.xlsx
+2018,9,17637,Southern Maryland Elec Coop Inc,MD,21671.402,166710.409,145754,SMECO,Final,sales_2018.xlsx
+2018,10,1167,Baltimore Gas & Electric Co,MD,84385.603,642367.382,886128,BGE,Final,sales_2018.xlsx
+2018,10,5027,Delmarva Power,MD,17794.373,112503.259,154290,Delmarva Power,Final,sales_2018.xlsx
+2018,10,15270,Potomac Electric Power Co,MD,52237.25,307152.993,414870,Pepco,Final,sales_2018.xlsx
+2018,10,15263,The Potomac Edison Company,MD,19074.883,189497.733,211464,Potomac Edison,Final,sales_2018.xlsx
+2018,10,17637,Southern Maryland Elec Coop Inc,MD,18647.604,132861.504,146138,SMECO,Final,sales_2018.xlsx
+2018,11,1167,Baltimore Gas & Electric Co,MD,93626.305,741052.294,886853,BGE,Final,sales_2018.xlsx
+2018,11,5027,Delmarva Power,MD,20100.153,134136.578,154560,Delmarva Power,Final,sales_2018.xlsx
+2018,11,15270,Potomac Electric Power Co,MD,43313.05,339778.587,414870,Pepco,Final,sales_2018.xlsx
+2018,11,15263,The Potomac Edison Company,MD,28506.081,251297.392,211022,Potomac Edison,Final,sales_2018.xlsx
+2018,11,17637,Southern Maryland Elec Coop Inc,MD,21214.441,157956.478,146190,SMECO,Final,sales_2018.xlsx
+2018,12,1167,Baltimore Gas & Electric Co,MD,113019.402,870706.693,887533,BGE,Final,sales_2018.xlsx
+2018,12,5027,Delmarva Power,MD,25994.2,178336.583,154824,Delmarva Power,Final,sales_2018.xlsx
+2018,12,15270,Potomac Electric Power Co,MD,55462.514,403696.096,414870,Pepco,Final,sales_2018.xlsx
+2018,12,15263,The Potomac Edison Company,MD,33165.978,293933.875,211541,Potomac Edison,Final,sales_2018.xlsx
+2018,12,17637,Southern Maryland Elec Coop Inc,MD,24493.163,239577.711,146336,SMECO,Final,sales_2018.xlsx
+2017,1,1167,Baltimore Gas & Electric Co,MD,135513,870103,869837,BGE,Final,sales_2017.xlsx
+2017,1,5027,Delmarva Power,MD,25252.298,183391.139,150261,Delmarva Power,Final,sales_2017.xlsx
+2017,1,15270,Potomac Electric Power Co,MD,58275.497,427707.286,409634,Pepco,Final,sales_2017.xlsx
+2017,1,15263,The Potomac Edison Company,MD,32035.942,292416.383,205375,Potomac Edison,Final,sales_2017.xlsx
+2017,1,17637,Southern Maryland Elec Coop Inc,MD,28666.991,222834.954,142634,SMECO,Final,sales_2017.xlsx
+2017,2,1167,Baltimore Gas & Electric Co,MD,106732,687987,869673,BGE,Final,sales_2017.xlsx
+2017,2,5027,Delmarva Power,MD,20687.167,143996.313,150359,Delmarva Power,Final,sales_2017.xlsx
+2017,2,15270,Potomac Electric Power Co,MD,47376.746,336238.747,409427,Pepco,Final,sales_2017.xlsx
+2017,2,15263,The Potomac Edison Company,MD,26468.672,240468.515,205621,Potomac Edison,Final,sales_2017.xlsx
+2017,2,17637,Southern Maryland Elec Coop Inc,MD,23616.443,179569.569,142633,SMECO,Final,sales_2017.xlsx
+2017,3,1167,Baltimore Gas & Electric Co,MD,113333,753082,870882,BGE,Final,sales_2017.xlsx
+2017,3,5027,Delmarva Power,MD,23075.99,159528.379,150383,Delmarva Power,Final,sales_2017.xlsx
+2017,3,15270,Potomac Electric Power Co,MD,48943.775,346963.201,410346,Pepco,Final,sales_2017.xlsx
+2017,3,15263,The Potomac Edison Company,MD,29826.409,271811.713,206247,Potomac Edison,Final,sales_2017.xlsx
+2017,3,17637,Southern Maryland Elec Coop Inc,MD,21552.483,159964.101,143138,SMECO,Final,sales_2017.xlsx
+2017,4,1167,Baltimore Gas & Electric Co,MD,84469,545625,871371,BGE,Final,sales_2017.xlsx
+2017,4,5027,Delmarva Power,MD,16344.563,110975.417,150594,Delmarva Power,Final,sales_2017.xlsx
+2017,4,15270,Potomac Electric Power Co,MD,40476.954,286156.177,410214,Pepco,Final,sales_2017.xlsx
+2017,4,15263,The Potomac Edison Company,MD,17447.577,155690.639,206179,Potomac Edison,Final,sales_2017.xlsx
+2017,4,17637,Southern Maryland Elec Coop Inc,MD,17069.023,144251.495,142435,SMECO,Final,sales_2017.xlsx
+2017,5,1167,Baltimore Gas & Electric Co,MD,85745,572022,870814,BGE,Final,sales_2017.xlsx
+2017,5,5027,Delmarva Power,MD,16473.215,101316.524,150836,Delmarva Power,Final,sales_2017.xlsx
+2017,5,15270,Potomac Electric Power Co,MD,40160.641,277413.063,410247,Pepco,Final,sales_2017.xlsx
+2017,5,15263,The Potomac Edison Company,MD,21115.299,189304.025,206539,Potomac Edison,Final,sales_2017.xlsx
+2017,5,17637,Southern Maryland Elec Coop Inc,MD,17398.519,116262.571,143098,SMECO,Final,sales_2017.xlsx
+2017,6,1167,Baltimore Gas & Electric Co,MD,108631,815165,871161,BGE,Final,sales_2017.xlsx
+2017,6,5027,Delmarva Power,MD,19928.071,129795.648,151240,Delmarva Power,Final,sales_2017.xlsx
+2017,6,15270,Potomac Electric Power Co,MD,65820.449,392562.878,411153,Pepco,Final,sales_2017.xlsx
+2017,6,15263,The Potomac Edison Company,MD,22587.126,206192.415,207020,Potomac Edison,Final,sales_2017.xlsx
+2017,6,17637,Southern Maryland Elec Coop Inc,MD,20669.618,154545.534,143009,SMECO,Final,sales_2017.xlsx
+2017,7,1167,Baltimore Gas & Electric Co,MD,131904,1004040,872327,BGE,Final,sales_2017.xlsx
+2017,7,5027,Delmarva Power,MD,25500.922,181689.635,151571,Delmarva Power,Final,sales_2017.xlsx
+2017,7,15270,Potomac Electric Power Co,MD,74161.096,482959.431,412592,Pepco,Final,sales_2017.xlsx
+2017,7,15263,The Potomac Edison Company,MD,28366.878,261407.095,208167,Potomac Edison,Final,sales_2017.xlsx
+2017,7,17637,Southern Maryland Elec Coop Inc,MD,24413.829,215059.091,143065,SMECO,Final,sales_2017.xlsx
+2017,8,1167,Baltimore Gas & Electric Co,MD,112198,829857,873179,BGE,Final,sales_2017.xlsx
+2017,8,5027,Delmarva Power,MD,22473.38,157567.34,151710,Delmarva Power,Final,sales_2017.xlsx
+2017,8,15270,Potomac Electric Power Co,MD,62895.43,404336.496,413256,Pepco,Final,sales_2017.xlsx
+2017,8,15263,The Potomac Edison Company,MD,24023.314,220383.297,208621,Potomac Edison,Final,sales_2017.xlsx
+2017,8,17637,Southern Maryland Elec Coop Inc,MD,21943.86,173394.138,143329,SMECO,Final,sales_2017.xlsx
+2017,9,1167,Baltimore Gas & Electric Co,MD,90707,663021,874373,BGE,Final,sales_2017.xlsx
+2017,9,5027,Delmarva Power,MD,18285.285,123783.203,151890,Delmarva Power,Final,sales_2017.xlsx
+2017,9,15270,Potomac Electric Power Co,MD,52544.456,324002.612,413592,Pepco,Final,sales_2017.xlsx
+2017,9,15263,The Potomac Edison Company,MD,20157.73,183189.855,208614,Potomac Edison,Final,sales_2017.xlsx
+2017,9,17637,Southern Maryland Elec Coop Inc,MD,18116.843,167522.279,143460,SMECO,Final,sales_2017.xlsx
+2017,10,1167,Baltimore Gas & Electric Co,MD,77201,556155,874626,BGE,Final,sales_2017.xlsx
+2017,10,5027,Delmarva Power,MD,14906.128,100459.379,151586,Delmarva Power,Final,sales_2017.xlsx
+2017,10,15270,Potomac Electric Power Co,MD,45259.966,280862.111,412928,Pepco,Final,sales_2017.xlsx
+2017,10,15263,The Potomac Edison Company,MD,19885.356,177780.232,209041,Potomac Edison,Final,sales_2017.xlsx
+2017,10,17637,Southern Maryland Elec Coop Inc,MD,17019.013,124239.151,143795,SMECO,Final,sales_2017.xlsx
+2017,11,1167,Baltimore Gas & Electric Co,MD,92294.545,696266.33,875419,BGE,Final,sales_2017.xlsx
+2017,11,5027,Delmarva Power,MD,17641.946,122850.674,151925,Delmarva Power,Final,sales_2017.xlsx
+2017,11,15270,Potomac Electric Power Co,MD,36109.246,295880.073,414264,Pepco,Final,sales_2017.xlsx
+2017,11,15263,The Potomac Edison Company,MD,25597.924,224969.042,209534,Potomac Edison,Final,sales_2017.xlsx
+2017,11,17637,Southern Maryland Elec Coop Inc,MD,19667.695,135308.876,143715,SMECO,Final,sales_2017.xlsx
+2017,12,1167,Baltimore Gas & Electric Co,MD,124149.932,950746.661,876554,BGE,Final,sales_2017.xlsx
+2017,12,5027,Delmarva Power,MD,25598.539,177717.264,152228,Delmarva Power,Final,sales_2017.xlsx
+2017,12,15270,Potomac Electric Power Co,MD,54712.284,418123.623,414870,Pepco,Final,sales_2017.xlsx
+2017,12,15263,The Potomac Edison Company,MD,35566.378,321029.174,209777,Potomac Edison,Final,sales_2017.xlsx
+2017,12,17637,Southern Maryland Elec Coop Inc,MD,25853.042,191075.337,143831,SMECO,Final,sales_2017.xlsx
+2016,1,1167,Baltimore Gas & Electric Co,MD,146395,1002686,852002,BGE,Final,sales_2016.xls
+2016,1,5027,Delmarva Power,MD,28812.324,195654.961,149325,Delmarva Power,Final,sales_2016.xls
+2016,1,15270,Potomac Electric Power Co,MD,64541.529,471417.287,403014,Pepco,Final,sales_2016.xls
+2016,1,15263,The Potomac Edison Company,MD,37360.422,332092.215,201593,Potomac Edison,Final,sales_2016.xls
+2016,1,17637,Southern Maryland Elec Coop Inc,MD,29240.895,210685.154,143179,SMECO,Final,sales_2016.xls
+2016,2,1167,Baltimore Gas & Electric Co,MD,128813,875268,854493,BGE,Final,sales_2016.xls
+2016,2,5027,Delmarva Power,MD,25676.695,166921.889,149682,Delmarva Power,Final,sales_2016.xls
+2016,2,15270,Potomac Electric Power Co,MD,55976.018,396904.528,404067,Pepco,Final,sales_2016.xls
+2016,2,15263,The Potomac Edison Company,MD,33385.485,297672.168,201655,Potomac Edison,Final,sales_2016.xls
+2016,2,17637,Southern Maryland Elec Coop Inc,MD,25194.498,215337.148,143434,SMECO,Final,sales_2016.xls
+2016,3,1167,Baltimore Gas & Electric Co,MD,104455,673517,855936,BGE,Final,sales_2016.xls
+2016,3,5027,Delmarva Power,MD,22327.319,147568.996,149671,Delmarva Power,Final,sales_2016.xls
+2016,3,15270,Potomac Electric Power Co,MD,54294.282,383464.887,405167,Pepco,Final,sales_2016.xls
+2016,3,15263,The Potomac Edison Company,MD,25355.04,224379.945,201887,Potomac Edison,Final,sales_2016.xls
+2016,3,17637,Southern Maryland Elec Coop Inc,MD,20666.968,175157.583,143388,SMECO,Final,sales_2016.xls
+2016,4,1167,Baltimore Gas & Electric Co,MD,88331,587220,857028,BGE,Final,sales_2016.xls
+2016,4,5027,Delmarva Power,MD,16446.811,104430.083,149725,Delmarva Power,Final,sales_2016.xls
+2016,4,15270,Potomac Electric Power Co,MD,41491.859,282664.571,404643,Pepco,Final,sales_2016.xls
+2016,4,15263,The Potomac Edison Company,MD,20619.62,180458.43,202122,Potomac Edison,Final,sales_2016.xls
+2016,4,17637,Southern Maryland Elec Coop Inc,MD,17410.343,140441.023,143520,SMECO,Final,sales_2016.xls
+2016,5,1167,Baltimore Gas & Electric Co,MD,87939,579431,858324,BGE,Final,sales_2016.xls
+2016,5,5027,Delmarva Power,MD,16385.269,102817.237,149927,Delmarva Power,Final,sales_2016.xls
+2016,5,15270,Potomac Electric Power Co,MD,40069.12,274206.015,404581,Pepco,Final,sales_2016.xls
+2016,5,15263,The Potomac Edison Company,MD,20412.784,178474.682,202435,Potomac Edison,Final,sales_2016.xls
+2016,5,17637,Southern Maryland Elec Coop Inc,MD,17822.341,115206.793,143156,SMECO,Final,sales_2016.xls
+2016,6,1167,Baltimore Gas & Electric Co,MD,111252,752949,861132,BGE,Final,sales_2016.xls
+2016,6,5027,Delmarva Power,MD,19926.136,128159.823,149979,Delmarva Power,Final,sales_2016.xls
+2016,6,15270,Potomac Electric Power Co,MD,63776.241,399393.355,404956,Pepco,Final,sales_2016.xls
+2016,6,15263,The Potomac Edison Company,MD,21672.771,206360.311,203105,Potomac Edison,Final,sales_2016.xls
+2016,6,17637,Southern Maryland Elec Coop Inc,MD,21698.126,155739.034,143753,SMECO,Final,sales_2016.xls
+2016,7,1167,Baltimore Gas & Electric Co,MD,151883,1084672,863458,BGE,Final,sales_2016.xls
+2016,7,5027,Delmarva Power,MD,28530.846,189320.339,149941,Delmarva Power,Final,sales_2016.xls
+2016,7,15270,Potomac Electric Power Co,MD,78030.543,512251.776,406025,Pepco,Final,sales_2016.xls
+2016,7,15263,The Potomac Edison Company,MD,29229.64,280889.267,203419,Potomac Edison,Final,sales_2016.xls
+2016,7,17637,Southern Maryland Elec Coop Inc,MD,27078.064,197321.902,143547,SMECO,Final,sales_2016.xls
+2016,8,1167,Baltimore Gas & Electric Co,MD,149698,1082709,866261,BGE,Final,sales_2016.xls
+2016,8,5027,Delmarva Power,MD,26040.817,174155.301,150163,Delmarva Power,Final,sales_2016.xls
+2016,8,15270,Potomac Electric Power Co,MD,70055.099,465938.947,407899,Pepco,Final,sales_2016.xls
+2016,8,15263,The Potomac Edison Company,MD,30178.175,278761.001,203852,Potomac Edison,Final,sales_2016.xls
+2016,8,17637,Southern Maryland Elec Coop Inc,MD,24610.63,206590.43,143728,SMECO,Final,sales_2016.xls
+2016,9,1167,Baltimore Gas & Electric Co,MD,104496,714638,867518,BGE,Final,sales_2016.xls
+2016,9,5027,Delmarva Power,MD,20733.896,144006.216,150117,Delmarva Power,Final,sales_2016.xls
+2016,9,15270,Potomac Electric Power Co,MD,70754.254,458909.625,408786,Pepco,Final,sales_2016.xls
+2016,9,15263,The Potomac Edison Company,MD,22309.89,204215.794,204293,Potomac Edison,Final,sales_2016.xls
+2016,9,17637,Southern Maryland Elec Coop Inc,MD,20527.301,208187.064,143337,SMECO,Final,sales_2016.xls
+2016,10,1167,Baltimore Gas & Electric Co,MD,82227,515892,869372,BGE,Final,sales_2016.xls
+2016,10,5027,Delmarva Power,MD,16391.638,103190.651,150259,Delmarva Power,Final,sales_2016.xls
+2016,10,15270,Potomac Electric Power Co,MD,45029.615,279442.867,409731,Pepco,Final,sales_2016.xls
+2016,10,15263,The Potomac Edison Company,MD,18463.699,167458.159,204506,Potomac Edison,Final,sales_2016.xls
+2016,10,17637,Southern Maryland Elec Coop Inc,MD,17154.431,126360.527,143118,SMECO,Final,sales_2016.xls
+2016,11,1167,Baltimore Gas & Electric Co,MD,96165,633015,870299,BGE,Final,sales_2016.xls
+2016,11,5027,Delmarva Power,MD,16974.69,114631.558,150023,Delmarva Power,Final,sales_2016.xls
+2016,11,15270,Potomac Electric Power Co,MD,35773.34,275549.974,410820,Pepco,Final,sales_2016.xls
+2016,11,15263,The Potomac Edison Company,MD,23216.971,212642.046,204825,Potomac Edison,Final,sales_2016.xls
+2016,11,17637,Southern Maryland Elec Coop Inc,MD,20583.392,124837.088,142741,SMECO,Final,sales_2016.xls
+2016,12,1167,Baltimore Gas & Electric Co,MD,130812,886098,869170,BGE,Final,sales_2016.xls
+2016,12,5027,Delmarva Power,MD,23732.557,166006.599,150174,Delmarva Power,Final,sales_2016.xls
+2016,12,15270,Potomac Electric Power Co,MD,53228.606,399647.755,410688,Pepco,Final,sales_2016.xls
+2016,12,15263,The Potomac Edison Company,MD,32512.402,301814.176,205078,Potomac Edison,Final,sales_2016.xls
+2016,12,17637,Southern Maryland Elec Coop Inc,MD,28496.876,192877.037,142810,SMECO,Final,sales_2016.xls
+2015,1,1167,Baltimore Gas & Electric Co,MD,137776,1028856,821339,BGE,Final,sales_2015.xls
+2015,1,5027,Delmarva Power,MD,31332.251,237326.105,147551,Delmarva Power,Final,sales_2015.xls
+2015,1,15270,Potomac Electric Power Co,MD,83658.491,665429.317,377530,Pepco,Final,sales_2015.xls
+2015,1,15263,The Potomac Edison Company,MD,35389.771,354568.545,195107,Potomac Edison,Final,sales_2015.xls
+2015,2,1167,Baltimore Gas & Electric Co,MD,140272,1074745,827037,BGE,Final,sales_2015.xls
+2015,2,5027,Delmarva Power,MD,33128.925,220652.424,139821,Delmarva Power,Final,sales_2015.xls
+2015,2,15270,Potomac Electric Power Co,MD,51935.537,397972.818,384136,Pepco,Final,sales_2015.xls
+2015,2,15263,The Potomac Edison Company,MD,35812.002,359726.197,195984,Potomac Edison,Final,sales_2015.xls
+2015,3,1167,Baltimore Gas & Electric Co,MD,116978,871312,831370,BGE,Final,sales_2015.xls
+2015,3,5027,Delmarva Power,MD,28020.827,198889.068,147231,Delmarva Power,Final,sales_2015.xls
+2015,3,15270,Potomac Electric Power Co,MD,45938.613,361247.204,386746,Pepco,Final,sales_2015.xls
+2015,3,15263,The Potomac Edison Company,MD,26582.413,264916.018,197364,Potomac Edison,Final,sales_2015.xls
+2015,4,1167,Baltimore Gas & Electric Co,MD,82762,586377,834087,BGE,Final,sales_2015.xls
+2015,4,5027,Delmarva Power,MD,14429.189,97477.112,148973,Delmarva Power,Final,sales_2015.xls
+2015,4,15270,Potomac Electric Power Co,MD,38035.24,286156.349,387628,Pepco,Final,sales_2015.xls
+2015,4,15263,The Potomac Edison Company,MD,19404.14,190719.554,198115,Potomac Edison,Final,sales_2015.xls
+2015,5,1167,Baltimore Gas & Electric Co,MD,90008,654270,836878,BGE,Final,sales_2015.xls
+2015,5,5027,Delmarva Power,MD,17903.874,118046.812,148952,Delmarva Power,Final,sales_2015.xls
+2015,5,15270,Potomac Electric Power Co,MD,45149.936,336336.907,386312,Pepco,Final,sales_2015.xls
+2015,5,15263,The Potomac Edison Company,MD,19949.299,195668.104,198298,Potomac Edison,Final,sales_2015.xls
+2015,6,1167,Baltimore Gas & Electric Co,MD,90179,595166,838473,BGE,Final,sales_2015.xls
+2015,6,5027,Delmarva Power,MD,18527.624,122127.342,149585,Delmarva Power,Final,sales_2015.xls
+2015,6,15270,Potomac Electric Power Co,MD,67077.632,430265.627,391695,Pepco,Final,sales_2015.xls
+2015,6,15263,The Potomac Edison Company,MD,23131.911,212478.501,199057,Potomac Edison,Final,sales_2015.xls
+2015,7,1167,Baltimore Gas & Electric Co,MD,133034,974090,839532,BGE,Final,sales_2015.xls
+2015,7,5027,Delmarva Power,MD,27487.829,183294.572,149379,Delmarva Power,Final,sales_2015.xls
+2015,7,15270,Potomac Electric Power Co,MD,60567.234,392757.152,395211,Pepco,Final,sales_2015.xls
+2015,7,15263,The Potomac Edison Company,MD,25606.144,237549.722,199234,Potomac Edison,Final,sales_2015.xls
+2015,8,1167,Baltimore Gas & Electric Co,MD,115854,855771,841368,BGE,Final,sales_2015.xls
+2015,8,5027,Delmarva Power,MD,25082.056,164108.731,149343,Delmarva Power,Final,sales_2015.xls
+2015,8,15270,Potomac Electric Power Co,MD,71997.464,469200.667,397503,Pepco,Final,sales_2015.xls
+2015,8,15263,The Potomac Edison Company,MD,25162.746,233231.252,199632,Potomac Edison,Final,sales_2015.xls
+2015,9,1167,Baltimore Gas & Electric Co,MD,91347,669175,842614,BGE,Final,sales_2015.xls
+2015,9,5027,Delmarva Power,MD,16775.316,108057.649,149277,Delmarva Power,Final,sales_2015.xls
+2015,9,15270,Potomac Electric Power Co,MD,55780.498,359340.438,398637,Pepco,Final,sales_2015.xls
+2015,9,15263,The Potomac Edison Company,MD,21160.04,194583.046,200346,Potomac Edison,Final,sales_2015.xls
+2015,10,1167,Baltimore Gas & Electric Co,MD,82045,492271,845682,BGE,Final,sales_2015.xls
+2015,10,5027,Delmarva Power,MD,17252.885,111743.719,149165,Delmarva Power,Final,sales_2015.xls
+2015,10,15270,Potomac Electric Power Co,MD,35988.391,222206.637,399994,Pepco,Final,sales_2015.xls
+2015,10,15263,The Potomac Edison Company,MD,19197.447,179291.811,200635,Potomac Edison,Final,sales_2015.xls
+2015,11,1167,Baltimore Gas & Electric Co,MD,87402,532562,848250,BGE,Final,sales_2015.xls
+2015,11,5027,Delmarva Power,MD,18157.29,114359.024,149244,Delmarva Power,Final,sales_2015.xls
+2015,11,15270,Potomac Electric Power Co,MD,43376.637,304219.973,400896,Pepco,Final,sales_2015.xls
+2015,11,15263,The Potomac Edison Company,MD,21635.75,203077.796,201243,Potomac Edison,Final,sales_2015.xls
+2015,12,1167,Baltimore Gas & Electric Co,MD,105959,656197,850688,BGE,Final,sales_2015.xls
+2015,12,5027,Delmarva Power,MD,20284.083,134639.793,149248,Delmarva Power,Final,sales_2015.xls
+2015,12,15270,Potomac Electric Power Co,MD,49709.221,360120.16,401733,Pepco,Final,sales_2015.xls
+2015,12,15263,The Potomac Edison Company,MD,25031.797,236433.236,201406,Potomac Edison,Final,sales_2015.xls
+2014,1,1167,Baltimore Gas & Electric Co,MD,145772,1072885,784482,BGE,Final,sales_2014.xls
+2014,1,5027,Delmarva Power,MD,31256.312,215631.51,143474,Delmarva Power,Final,sales_2014.xls
+2014,1,15270,Potomac Electric Power Co,MD,65022.359,481824.558,363550,Pepco,Final,sales_2014.xls
+2014,1,15263,The Potomac Edison Company,MD,32759.612,349565.841,192473,Potomac Edison,Final,sales_2014.xls
+2014,2,1167,Baltimore Gas & Electric Co,MD,122724,887735,787174,BGE,Final,sales_2014.xls
+2014,2,5027,Delmarva Power,MD,24538.683,170752.824,143618,Delmarva Power,Final,sales_2014.xls
+2014,2,15270,Potomac Electric Power Co,MD,55649.971,405242.734,363476,Pepco,Final,sales_2014.xls
+2014,2,15263,The Potomac Edison Company,MD,26847.168,284110.552,192588,Potomac Edison,Final,sales_2014.xls
+2014,3,1167,Baltimore Gas & Electric Co,MD,112576,810927,789542,BGE,Final,sales_2014.xls
+2014,3,5027,Delmarva Power,MD,23427.192,160699.335,143828,Delmarva Power,Final,sales_2014.xls
+2014,3,15270,Potomac Electric Power Co,MD,53850.877,390727.21,366231,Pepco,Final,sales_2014.xls
+2014,3,15263,The Potomac Edison Company,MD,28614.727,303257.023,192663,Potomac Edison,Final,sales_2014.xls
+2014,4,1167,Baltimore Gas & Electric Co,MD,78872,527026,793532,BGE,Final,sales_2014.xls
+2014,4,5027,Delmarva Power,MD,20720.362,140976.783,144265,Delmarva Power,Final,sales_2014.xls
+2014,4,15270,Potomac Electric Power Co,MD,42388.929,302927.603,367259,Pepco,Final,sales_2014.xls
+2014,4,15263,The Potomac Edison Company,MD,19212.584,200530.188,192829,Potomac Edison,Final,sales_2014.xls
+2014,5,1167,Baltimore Gas & Electric Co,MD,82805,552337,797238,BGE,Final,sales_2014.xls
+2014,5,5027,Delmarva Power,MD,18918.837,124926.976,145164,Delmarva Power,Final,sales_2014.xls
+2014,5,15270,Potomac Electric Power Co,MD,39718.121,277247.008,369392,Pepco,Final,sales_2014.xls
+2014,5,15263,The Potomac Edison Company,MD,18716.545,194620.364,192688,Potomac Edison,Final,sales_2014.xls
+2014,6,1167,Baltimore Gas & Electric Co,MD,93225,728181,798197,BGE,Final,sales_2014.xls
+2014,6,5027,Delmarva Power,MD,17931.762,119227.399,145785,Delmarva Power,Final,sales_2014.xls
+2014,6,15270,Potomac Electric Power Co,MD,54658.841,359372.511,368911,Pepco,Final,sales_2014.xls
+2014,6,15263,The Potomac Edison Company,MD,22074.945,203529.804,192234,Potomac Edison,Final,sales_2014.xls
+2014,7,1167,Baltimore Gas & Electric Co,MD,112316,829402,801522,BGE,Final,sales_2014.xls
+2014,7,5027,Delmarva Power,MD,22364.965,161052.741,145999,Delmarva Power,Final,sales_2014.xls
+2014,7,15270,Potomac Electric Power Co,MD,62140.144,440793.199,367906,Pepco,Final,sales_2014.xls
+2014,7,15263,The Potomac Edison Company,MD,22912.282,212331.818,191312,Potomac Edison,Final,sales_2014.xls
+2014,8,1167,Baltimore Gas & Electric Co,MD,105510,784382,805632,BGE,Final,sales_2014.xls
+2014,8,5027,Delmarva Power,MD,20691.837,143875.844,145722,Delmarva Power,Final,sales_2014.xls
+2014,8,15270,Potomac Electric Power Co,MD,54290.493,371736.441,368582,Pepco,Final,sales_2014.xls
+2014,8,15263,The Potomac Edison Company,MD,23193.726,215303.229,191592,Potomac Edison,Final,sales_2014.xls
+2014,9,1167,Baltimore Gas & Electric Co,MD,87744,669894,810390,BGE,Final,sales_2014.xls
+2014,9,5027,Delmarva Power,MD,16869.588,117503.384,145861,Delmarva Power,Final,sales_2014.xls
+2014,9,15270,Potomac Electric Power Co,MD,46471.554,312932.111,371308,Pepco,Final,sales_2014.xls
+2014,9,15263,The Potomac Edison Company,MD,18396.7,169074.954,192035,Potomac Edison,Final,sales_2014.xls
+2014,10,1167,Baltimore Gas & Electric Co,MD,76625,559471,813220,BGE,Final,sales_2014.xls
+2014,10,5027,Delmarva Power,MD,13457.815,90337.82,146192,Delmarva Power,Final,sales_2014.xls
+2014,10,15270,Potomac Electric Power Co,MD,38672.268,255663.624,374788,Pepco,Final,sales_2014.xls
+2014,10,15263,The Potomac Edison Company,MD,16983.045,168575.449,192337,Potomac Edison,Final,sales_2014.xls
+2014,11,1167,Baltimore Gas & Electric Co,MD,95254,713643,815786,BGE,Final,sales_2014.xls
+2014,11,5027,Delmarva Power,MD,17781.976,123890.072,146533,Delmarva Power,Final,sales_2014.xls
+2014,11,15270,Potomac Electric Power Co,MD,38590.941,303409.28,377217,Pepco,Final,sales_2014.xls
+2014,11,15263,The Potomac Edison Company,MD,24250.293,245182.956,192827,Potomac Edison,Final,sales_2014.xls
+2014,12,1167,Baltimore Gas & Electric Co,MD,110568,792022,817200,BGE,Final,sales_2014.xls
+2014,12,5027,Delmarva Power,MD,24566.06,176698.869,146731,Delmarva Power,Final,sales_2014.xls
+2014,12,15270,Potomac Electric Power Co,MD,50174.191,391969.358,380078,Pepco,Final,sales_2014.xls
+2014,12,15263,The Potomac Edison Company,MD,26055.297,264083.978,194737,Potomac Edison,Final,sales_2014.xls
+2013,1,1167,Baltimore Gas & Electric Co,MD,116744,899745,807980,BGE,Final,sales_2013.xls
+2013,1,5027,Delmarva Power,MD,25667.215,192489.124,145899,Delmarva Power,Final,sales_2013.xls
+2013,1,15270,Potomac Electric Power Co,MD,59013.796,467899.685,370760,Pepco,Final,sales_2013.xls
+2013,1,15263,The Potomac Edison Company,MD,29086.482,299365.289,193551,Potomac Edison,Final,sales_2013.xls
+2013,2,1167,Baltimore Gas & Electric Co,MD,105319,810938,804681,BGE,Final,sales_2013.xls
+2013,2,5027,Delmarva Power,MD,23206.426,174776.503,145819,Delmarva Power,Final,sales_2013.xls
+2013,2,15270,Potomac Electric Power Co,MD,50025.771,389985.263,368046,Pepco,Final,sales_2013.xls
+2013,2,15263,The Potomac Edison Company,MD,26288.294,268954.327,193096,Potomac Edison,Final,sales_2013.xls
+2013,3,1167,Baltimore Gas & Electric Co,MD,101683,768783,801119,BGE,Final,sales_2013.xls
+2013,3,5027,Delmarva Power,MD,25020.008,189797.604,145798,Delmarva Power,Final,sales_2013.xls
+2013,3,15270,Potomac Electric Power Co,MD,41326.402,332832.815,365861,Pepco,Final,sales_2013.xls
+2013,3,15263,The Potomac Edison Company,MD,27379.19,280577.647,192305,Potomac Edison,Final,sales_2013.xls
+2013,4,1167,Baltimore Gas & Electric Co,MD,78030,580004,798517,BGE,Final,sales_2013.xls
+2013,4,5027,Delmarva Power,MD,12917.377,96830.748,145692,Delmarva Power,Final,sales_2013.xls
+2013,4,15270,Potomac Electric Power Co,MD,36450.922,288696.696,362861,Pepco,Final,sales_2013.xls
+2013,4,15263,The Potomac Edison Company,MD,19372.239,192150.041,191674,Potomac Edison,Final,sales_2013.xls
+2013,5,1167,Baltimore Gas & Electric Co,MD,79838,600384,791525,BGE,Final,sales_2013.xls
+2013,5,5027,Delmarva Power,MD,15083.685,108737.851,145794,Delmarva Power,Final,sales_2013.xls
+2013,5,15270,Potomac Electric Power Co,MD,34151.546,261618.518,360944,Pepco,Final,sales_2013.xls
+2013,5,15263,The Potomac Edison Company,MD,20980.371,213701.156,191334,Potomac Edison,Final,sales_2013.xls
+2013,6,1167,Baltimore Gas & Electric Co,MD,107842,717912,786763,BGE,Final,sales_2013.xls
+2013,6,5027,Delmarva Power,MD,18941.037,128284.063,145409,Delmarva Power,Final,sales_2013.xls
+2013,6,15270,Potomac Electric Power Co,MD,51539.133,352865.776,358221,Pepco,Final,sales_2013.xls
+2013,6,15263,The Potomac Edison Company,MD,20200.815,202079.209,190876,Potomac Edison,Final,sales_2013.xls
+2013,7,1167,Baltimore Gas & Electric Co,MD,133392,942499,784193,BGE,Final,sales_2013.xls
+2013,7,5027,Delmarva Power,MD,24478.582,171800.015,145812,Delmarva Power,Final,sales_2013.xls
+2013,7,15270,Potomac Electric Power Co,MD,69820.991,480259.026,355621,Pepco,Final,sales_2013.xls
+2013,7,15263,The Potomac Edison Company,MD,23209.478,234236.392,190643,Potomac Edison,Final,sales_2013.xls
+2013,8,1167,Baltimore Gas & Electric Co,MD,117248,806540,784773,BGE,Final,sales_2013.xls
+2013,8,5027,Delmarva Power,MD,21026.442,148247.35,143785,Delmarva Power,Final,sales_2013.xls
+2013,8,15270,Potomac Electric Power Co,MD,60875.621,413379.569,355340,Pepco,Final,sales_2013.xls
+2013,8,15263,The Potomac Edison Company,MD,21188.157,213336.12,190637,Potomac Edison,Final,sales_2013.xls
+2013,9,1167,Baltimore Gas & Electric Co,MD,96061,663444,784005,BGE,Final,sales_2013.xls
+2013,9,5027,Delmarva Power,MD,15591.547,107037.217,144417,Delmarva Power,Final,sales_2013.xls
+2013,9,15270,Potomac Electric Power Co,MD,48219.051,312126.251,359267,Pepco,Final,sales_2013.xls
+2013,9,15263,The Potomac Edison Company,MD,18566.327,185576.746,190932,Potomac Edison,Final,sales_2013.xls
+2013,10,1167,Baltimore Gas & Electric Co,MD,87397,631004,782838,BGE,Final,sales_2013.xls
+2013,10,5027,Delmarva Power,MD,12700.544,86175.938,143950,Delmarva Power,Final,sales_2013.xls
+2013,10,15270,Potomac Electric Power Co,MD,37719.129,243513.462,358634,Pepco,Final,sales_2013.xls
+2013,10,15263,The Potomac Edison Company,MD,18201.161,185880.866,191236,Potomac Edison,Final,sales_2013.xls
+2013,11,1167,Baltimore Gas & Electric Co,MD,98558,723460,782786,BGE,Final,sales_2013.xls
+2013,11,5027,Delmarva Power,MD,17305.558,116904.458,143698,Delmarva Power,Final,sales_2013.xls
+2013,11,15270,Potomac Electric Power Co,MD,37842.388,282966.044,360094,Pepco,Final,sales_2013.xls
+2013,11,15263,The Potomac Edison Company,MD,21944.626,226106.759,191732,Potomac Edison,Final,sales_2013.xls
+2013,12,1167,Baltimore Gas & Electric Co,MD,116354,822302,781835,BGE,Final,sales_2013.xls
+2013,12,5027,Delmarva Power,MD,29747.792,206685.7,143429,Delmarva Power,Final,sales_2013.xls
+2013,12,15270,Potomac Electric Power Co,MD,57102.02,424783.862,363385,Pepco,Final,sales_2013.xls
+2013,12,15263,The Potomac Edison Company,MD,26316.338,273227.837,192117,Potomac Edison,Final,sales_2013.xls
+2012,1,1167,Baltimore Gas & Electric Co,MD,119243,918909,854160,BGE,,sales_2012.xls
+2012,1,5027,Delmarva Power,MD,23889.759,191437.594,155984,Delmarva Power,,sales_2012.xls
+2012,1,15270,Potomac Electric Power Co,MD,56211.633,455472.809,385053,Pepco,,sales_2012.xls
+2012,1,15263,The Potomac Edison Company,MD,31547.886,310312.02,206339,Potomac Edison,,sales_2012.xls
+2012,2,1167,Baltimore Gas & Electric Co,MD,103810,797891,852366,BGE,,sales_2012.xls
+2012,2,5027,Delmarva Power,MD,20832.829,166362.27,156108,Delmarva Power,,sales_2012.xls
+2012,2,15270,Potomac Electric Power Co,MD,47620.802,375891.554,384609,Pepco,,sales_2012.xls
+2012,2,15263,The Potomac Edison Company,MD,27958.996,275877.197,205703,Potomac Edison,,sales_2012.xls
+2012,3,1167,Baltimore Gas & Electric Co,MD,89576,659279,849866,BGE,,sales_2012.xls
+2012,3,5027,Delmarva Power,MD,19202.365,153121.837,155922,Delmarva Power,,sales_2012.xls
+2012,3,15270,Potomac Electric Power Co,MD,40407.407,319899.963,384590,Pepco,,sales_2012.xls
+2012,3,15263,The Potomac Edison Company,MD,22718.987,220356.374,205634,Potomac Edison,,sales_2012.xls
+2012,4,1167,Baltimore Gas & Electric Co,MD,81476,605946,842615,BGE,,sales_2012.xls
+2012,4,5027,Delmarva Power,MD,14430.201,112432.578,155014,Delmarva Power,,sales_2012.xls
+2012,4,15270,Potomac Electric Power Co,MD,34107.383,262398.115,382219,Pepco,,sales_2012.xls
+2012,4,15263,The Potomac Edison Company,MD,20529.294,203666.389,201776,Potomac Edison,,sales_2012.xls
+2012,5,1167,Baltimore Gas & Electric Co,MD,84374,627145,837159,BGE,,sales_2012.xls
+2012,5,5027,Delmarva Power,MD,12442.305,95089.29,153634,Delmarva Power,,sales_2012.xls
+2012,5,15270,Potomac Electric Power Co,MD,39833.134,310100.227,380322,Pepco,,sales_2012.xls
+2012,5,15263,The Potomac Edison Company,MD,17541.633,165644.515,200210,Potomac Edison,,sales_2012.xls
+2012,6,1167,Baltimore Gas & Electric Co,MD,100871,755213,833087,BGE,,sales_2012.xls
+2012,6,5027,Delmarva Power,MD,19027.061,139361.586,152269,Delmarva Power,,sales_2012.xls
+2012,6,15270,Potomac Electric Power Co,MD,53193.115,362170.939,378049,Pepco,,sales_2012.xls
+2012,6,15263,The Potomac Edison Company,MD,21983.579,232328.698,199042,Potomac Edison,,sales_2012.xls
+2012,7,1167,Baltimore Gas & Electric Co,MD,140230,1080085,831985,BGE,,sales_2012.xls
+2012,7,5027,Delmarva Power,MD,27930.687,205285.915,151227,Delmarva Power,,sales_2012.xls
+2012,7,15270,Potomac Electric Power Co,MD,75020.24,535231.038,374651,Pepco,,sales_2012.xls
+2012,7,15263,The Potomac Edison Company,MD,24100.751,240178.168,199103,Potomac Edison,,sales_2012.xls
+2012,8,1167,Baltimore Gas & Electric Co,MD,128994,968350,829114,BGE,,sales_2012.xls
+2012,8,5027,Delmarva Power,MD,24731.688,177057.021,149893,Delmarva Power,,sales_2012.xls
+2012,8,15270,Potomac Electric Power Co,MD,68151.863,485704.648,374986,Pepco,,sales_2012.xls
+2012,8,15263,The Potomac Edison Company,MD,25922.222,244233.888,197759,Potomac Edison,,sales_2012.xls
+2012,9,1167,Baltimore Gas & Electric Co,MD,96179,716428,825656,BGE,,sales_2012.xls
+2012,9,5027,Delmarva Power,MD,21415.578,152848.792,148680,Delmarva Power,,sales_2012.xls
+2012,9,15270,Potomac Electric Power Co,MD,48802.592,336247.041,375789,Pepco,,sales_2012.xls
+2012,9,15263,The Potomac Edison Company,MD,20182.889,195014.438,197004,Potomac Edison,,sales_2012.xls
+2012,10,1167,Baltimore Gas & Electric Co,MD,79313,607495,821311,BGE,,sales_2012.xls
+2012,10,5027,Delmarva Power,MD,13196.5,99046.007,147711,Delmarva Power,,sales_2012.xls
+2012,10,15270,Potomac Electric Power Co,MD,34653.091,239090.698,374736,Pepco,,sales_2012.xls
+2012,10,15263,The Potomac Edison Company,MD,21994.907,211170.422,195751,Potomac Edison,,sales_2012.xls
+2012,11,1167,Baltimore Gas & Electric Co,MD,93504,728295,816406,BGE,,sales_2012.xls
+2012,11,5027,Delmarva Power,MD,17304.065000000002,129292.121,146995,Delmarva Power,,sales_2012.xls
+2012,11,15270,Potomac Electric Power Co,MD,37516.057,309194.739,371537,Pepco,,sales_2012.xls
+2012,11,15263,The Potomac Edison Company,MD,25844.982,247287.128,194788,Potomac Edison,,sales_2012.xls
+2012,12,1167,Baltimore Gas & Electric Co,MD,105098,808189,811675,BGE,,sales_2012.xls
+2012,12,5027,Delmarva Power,MD,21550.64,162788.891,145925,Delmarva Power,,sales_2012.xls
+2012,12,15270,Potomac Electric Power Co,MD,48477.073,382864.773,371041,Pepco,,sales_2012.xls
+2012,12,15263,The Potomac Edison Company,MD,25178.573,241730.762,193992,Potomac Edison,,sales_2012.xls
+2011,1,1167,Baltimore Gas & Electric Co,MD,155978,1137144,924278,BGE,,sales_2011.xls
+2011,1,5027,Delmarva Power,MD,34720.423,259442.829,160827,Delmarva Power,,sales_2011.xls
+2011,1,15270,Potomac Electric Power Co,MD,82874.191,593915.413,421160,Pepco,,sales_2011.xls
+2011,1,15263,The Potomac Edison Company,MD,42077.625,381093.554,209408,Potomac Edison,,sales_2011.xls
+2011,2,1167,Baltimore Gas & Electric Co,MD,122193,862676,916041,BGE,,sales_2011.xls
+2011,2,5027,Delmarva Power,MD,28267.091,207430.726,159930,Delmarva Power,,sales_2011.xls
+2011,2,15270,Potomac Electric Power Co,MD,62669.786,439408.338,415958,Pepco,,sales_2011.xls
+2011,2,15263,The Potomac Edison Company,MD,36722.05,319809.74,208937,Potomac Edison,,sales_2011.xls
+2011,3,1167,Baltimore Gas & Electric Co,MD,118568,836290,907805,BGE,,sales_2011.xls
+2011,3,5027,Delmarva Power,MD,24371.759,174896.85,159737,Delmarva Power,,sales_2011.xls
+2011,3,15270,Potomac Electric Power Co,MD,50838.008,356125.806,413300,Pepco,,sales_2011.xls
+2011,3,15263,The Potomac Edison Company,MD,32578.698,287025.968,208374,Potomac Edison,,sales_2011.xls
+2011,4,1167,Baltimore Gas & Electric Co,MD,91310,626856,898741,BGE,,sales_2011.xls
+2011,4,5027,Delmarva Power,MD,19076.418,139362.081,159880,Delmarva Power,,sales_2011.xls
+2011,4,15270,Potomac Electric Power Co,MD,46729.02,327092.145,411454,Pepco,,sales_2011.xls
+2011,4,15263,The Potomac Edison Company,MD,23991.179,209560.072,207156,Potomac Edison,,sales_2011.xls
+2011,5,1167,Baltimore Gas & Electric Co,MD,94402,647788,892150,BGE,,sales_2011.xls
+2011,5,5027,Delmarva Power,MD,15292.07,110360.645,159537,Delmarva Power,,sales_2011.xls
+2011,5,15270,Potomac Electric Power Co,MD,45382.187,310888.255,408674,Pepco,,sales_2011.xls
+2011,5,15263,The Potomac Edison Company,MD,21465.257,185751.655,206279,Potomac Edison,,sales_2011.xls
+2011,6,1167,Baltimore Gas & Electric Co,MD,120914,881230,883561,BGE,,sales_2011.xls
+2011,6,5027,Delmarva Power,MD,20966.475,143853.01,159577,Delmarva Power,,sales_2011.xls
+2011,6,15270,Potomac Electric Power Co,MD,70002.435,454727.235,406455,Pepco,,sales_2011.xls
+2011,6,15263,The Potomac Edison Company,MD,23303.261,221531.461,205641,Potomac Edison,,sales_2011.xls
+2011,7,1167,Baltimore Gas & Electric Co,MD,154287,1174370,875420,BGE,,sales_2011.xls
+2011,7,5027,Delmarva Power,MD,24372.572,182104.605,158495,Delmarva Power,,sales_2011.xls
+2011,7,15270,Potomac Electric Power Co,MD,83478.192,578403.162,402621,Pepco,,sales_2011.xls
+2011,7,15263,The Potomac Edison Company,MD,29341.149,290116.059,205380,Potomac Edison,,sales_2011.xls
+2011,8,1167,Baltimore Gas & Electric Co,MD,125005,912293,869410,BGE,,sales_2011.xls
+2011,8,5027,Delmarva Power,MD,27314.716,202848.86,156927,Delmarva Power,,sales_2011.xls
+2011,8,15270,Potomac Electric Power Co,MD,77057.997,533112.999,397320,Pepco,,sales_2011.xls
+2011,8,15263,The Potomac Edison Company,MD,28520.456,277117.407,205303,Potomac Edison,,sales_2011.xls
+2011,9,1167,Baltimore Gas & Electric Co,MD,100161,738053,864721,BGE,,sales_2011.xls
+2011,9,5027,Delmarva Power,MD,22267.9,163646.613,156404,Delmarva Power,,sales_2011.xls
+2011,9,15270,Potomac Electric Power Co,MD,52904.493,355335.348,396894,Pepco,,sales_2011.xls
+2011,9,15263,The Potomac Edison Company,MD,22516.833,216514.089,205754,Potomac Edison,,sales_2011.xls
+2011,10,1167,Baltimore Gas & Electric Co,MD,83997,646584,860967,BGE,,sales_2011.xls
+2011,10,5027,Delmarva Power,MD,15468.901,114123.948,156030,Delmarva Power,,sales_2011.xls
+2011,10,15270,Potomac Electric Power Co,MD,37755.986,261404.083,386611,Pepco,,sales_2011.xls
+2011,10,15263,The Potomac Edison Company,MD,19894.483,192567.513,205861,Potomac Edison,,sales_2011.xls
+2011,11,1167,Baltimore Gas & Electric Co,MD,81163,597161,858356,BGE,,sales_2011.xls
+2011,11,5027,Delmarva Power,MD,14735.343,115190.767,155708,Delmarva Power,,sales_2011.xls
+2011,11,15270,Potomac Electric Power Co,MD,34110.447,294662.718,384975,Pepco,,sales_2011.xls
+2011,11,15263,The Potomac Edison Company,MD,21893.022,216296.04,206371,Potomac Edison,,sales_2011.xls
+2011,12,1167,Baltimore Gas & Electric Co,MD,103615,760921,855554,BGE,,sales_2011.xls
+2011,12,5027,Delmarva Power,MD,18315.535,145176.892,155932,Delmarva Power,,sales_2011.xls
+2011,12,15270,Potomac Electric Power Co,MD,47142.457,382844.463,384920,Pepco,,sales_2011.xls
+2011,12,15263,The Potomac Edison Company,MD,29430.242,290093.582,206664,Potomac Edison,,sales_2011.xls
+2010,1,1167,Baltimore Gas & Electric Co,MD,200490,1313375,1057837,BGE,,sales_2010.xls
+2010,1,5027,Delmarva Power,MD,36752.153,260039.401,170808,Delmarva Power,,sales_2010.xls
+2010,1,15270,Potomac Electric Power Co,MD,90359.234,626595.522,440258,Pepco,,sales_2010.xls
+2010,1,15263,The Potomac Edison Company,MD,42217.215,371765.373,217350,Potomac Edison,,sales_2010.xls
+2010,2,1167,Baltimore Gas & Electric Co,MD,179237,1181796,1046547,BGE,,sales_2010.xls
+2010,2,5027,Delmarva Power,MD,33378.666,226609.09,170807,Delmarva Power,,sales_2010.xls
+2010,2,15270,Potomac Electric Power Co,MD,76417.651,514614.484,440697,Pepco,,sales_2010.xls
+2010,2,15263,The Potomac Edison Company,MD,38785.572,339399.211,217000,Potomac Edison,,sales_2010.xls
+2010,3,1167,Baltimore Gas & Electric Co,MD,142609,920522,1036590,BGE,,sales_2010.xls
+2010,3,5027,Delmarva Power,MD,32358.539,215676.514,170635,Delmarva Power,,sales_2010.xls
+2010,3,15270,Potomac Electric Power Co,MD,63230.418,419178.702,440302,Pepco,,sales_2010.xls
+2010,3,15263,The Potomac Edison Company,MD,33373.951,289852.614,217532,Potomac Edison,,sales_2010.xls
+2010,4,1167,Baltimore Gas & Electric Co,MD,120538,789107,1031573,BGE,,sales_2010.xls
+2010,4,5027,Delmarva Power,MD,20787.887,137224.648,170705,Delmarva Power,,sales_2010.xls
+2010,4,15270,Potomac Electric Power Co,MD,47281.89,303726.243,439537,Pepco,,sales_2010.xls
+2010,4,15263,The Potomac Edison Company,MD,25789.448,221844.93,217433,Potomac Edison,,sales_2010.xls
+2010,5,1167,Baltimore Gas & Electric Co,MD,129325,875664,1027640,BGE,,sales_2010.xls
+2010,5,5027,Delmarva Power,MD,17426.674,114796.666,170667,Delmarva Power,,sales_2010.xls
+2010,5,15270,Potomac Electric Power Co,MD,55140.167,359993.441,439334,Pepco,,sales_2010.xls
+2010,5,15263,The Potomac Edison Company,MD,24031.72,203814.194,216865,Potomac Edison,,sales_2010.xls
+2010,6,1167,Baltimore Gas & Electric Co,MD,170959,1141133,1021799,BGE,,sales_2010.xls
+2010,6,5027,Delmarva Power,MD,23606.983,148853.717,170416,Delmarva Power,,sales_2010.xls
+2010,6,15270,Potomac Electric Power Co,MD,89484.925,509901.034,438308,Pepco,,sales_2010.xls
+2010,6,15263,The Potomac Edison Company,MD,29753.238,247659.155,216932,Potomac Edison,,sales_2010.xls
+2010,7,1167,Baltimore Gas & Electric Co,MD,202383,1365269,1010480,BGE,,sales_2010.xls
+2010,7,5027,Delmarva Power,MD,33551.641,217421.215,170599,Delmarva Power,,sales_2010.xls
+2010,7,15270,Potomac Electric Power Co,MD,115000.577,675908.179,438160,Pepco,,sales_2010.xls
+2010,7,15263,The Potomac Edison Company,MD,36853.2,311057.941,216692,Potomac Edison,,sales_2010.xls
+2010,8,1167,Baltimore Gas & Electric Co,MD,179476,1197760,998084,BGE,,sales_2010.xls
+2010,8,5027,Delmarva Power,MD,34040.021,219167.731,170240,Delmarva Power,,sales_2010.xls
+2010,8,15270,Potomac Electric Power Co,MD,97598.764,582132.903,436577,Pepco,,sales_2010.xls
+2010,8,15263,The Potomac Edison Company,MD,34754.269,292820.54,216088,Potomac Edison,,sales_2010.xls
+2010,9,1167,Baltimore Gas & Electric Co,MD,138001,921230,984357,BGE,,sales_2010.xls
+2010,9,5027,Delmarva Power,MD,29506.01,188583.64,169235,Delmarva Power,,sales_2010.xls
+2010,9,15270,Potomac Electric Power Co,MD,72196.628,414809.709,433630,Pepco,,sales_2010.xls
+2010,9,15263,The Potomac Edison Company,MD,27840.281,233748.649,215465,Potomac Edison,,sales_2010.xls
+2010,10,1167,Baltimore Gas & Electric Co,MD,89305,721268,964419,BGE,,sales_2010.xls
+2010,10,5027,Delmarva Power,MD,19002.628,128705.73,167650,Delmarva Power,,sales_2010.xls
+2010,10,15270,Potomac Electric Power Co,MD,50456.501,306438.943,431659,Pepco,,sales_2010.xls
+2010,10,15263,The Potomac Edison Company,MD,24783.842,217723.904,214337,Potomac Edison,,sales_2010.xls
+2010,11,1167,Baltimore Gas & Electric Co,MD,102921,768616,948765,BGE,,sales_2010.xls
+2010,11,5027,Delmarva Power,MD,16634.048,119810.572,165530,Delmarva Power,,sales_2010.xls
+2010,11,15270,Potomac Electric Power Co,MD,42774.068,325515.005,428089,Pepco,,sales_2010.xls
+2010,11,15263,The Potomac Edison Company,MD,27148.551,240298.093,212752,Potomac Edison,,sales_2010.xls
+2010,12,1167,Baltimore Gas & Electric Co,MD,153375,1148588,935625,BGE,,sales_2010.xls
+2010,12,5027,Delmarva Power,MD,24312.828,179577.388,162704,Delmarva Power,,sales_2010.xls
+2010,12,15270,Potomac Electric Power Co,MD,72899.058,523129.585,424277,Pepco,,sales_2010.xls
+2010,12,15263,The Potomac Edison Company,MD,37267.745,333292.129,210900,Potomac Edison,,sales_2010.xls
